@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-058",
+ "run_id": "EXP-058-R001",
+ "kind": "exploratory",
+ "synthetic": false,
+ "model": "FEDE (LightGBM)",
+ "seed": 20261010,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T15:26:18+07:00",
+ "completed_at": "2027-01-01T15:27:36+07:00",
+ "duration_seconds": 78,
+ "config_sha256": "5f4f79a546501819fd25e7b9bd80dd35915b22526db871c54aa43a9961e841f5",
+ "metrics_sha256": "56e7f89eaaaefe937340de0ba81b60fa4c87b39a8f0b214639209209219897c9",
+ "interpretation": "SYNTHETIC; T3 holds: RAMBU 92.7 against FEDE 74.1 on 22 cases, but FEDE is better on the vanished hint (95.0 against 85.8) and needs 186 ms. Plan section 45b; 09_results/fede_new.json",
+ "config": "configs/fede_new_time_SYNTHETIC.json",
+ "script": "experiments/fede_new.py",
+ "python": "3.12.10",
+ "used_for": "known methods on new draws"
+}

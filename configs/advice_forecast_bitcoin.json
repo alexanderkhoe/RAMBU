@@ -1,0 +1,15 @@
+{
+ "part": "bitcoin",
+ "workers": 5,
+ "repeats": [
+  0,
+  5
+ ],
+ "models": [
+  "rf",
+  "linear"
+ ],
+ "dataset": "Bitcoin days 2020-2024, real",
+ "split": "six half-years 2022-2024, 731 training days each",
+ "metrics": "absolute error against the random walk"
+}

@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-056",
+ "run_id": "EXP-056-R003",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v5 and rivals",
+ "seed": 391,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T14:37:40+07:00",
+ "completed_at": "2027-01-01T15:03:30+07:00",
+ "duration_seconds": 1550,
+ "config_sha256": "2570c081e3ec08b8cd10fcd32f4f49dc909faf04e5c090c4f99024e06be8857c",
+ "metrics_sha256": "8c7ec2bbb8bfa77b93270bff462e1a3078085f8734b860f868f6d6845e9d6fcf",
+ "interpretation": "Part: maps. SYNTHETIC; judged together: T1 and T2 hold, transfer entropy is the closest rival, both Granger tests are better for weak hints, simple tests are faster. Plan section 43; 09_results/rivals_new.json",
+ "config": "configs/rivals_new_maps_SYNTHETIC.json",
+ "script": "experiments/rivals_new.py",
+ "python": "3.12.10",
+ "used_for": "known methods on new draws"
+}

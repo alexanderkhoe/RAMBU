@@ -1,0 +1,8 @@
+{
+ "part": "time",
+ "repeats": 10,
+ "workers": 1,
+ "dataset": "Bitcoin days with SYNTHETIC directions",
+ "split": "training days",
+ "metrics": "time to decide"
+}

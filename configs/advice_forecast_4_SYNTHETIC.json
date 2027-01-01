@@ -1,0 +1,16 @@
+{
+ "part": "planted",
+ "workers": 5,
+ "repeats": [
+  30,
+  40
+ ],
+ "family": 6300,
+ "models": [
+  "rf",
+  "linear"
+ ],
+ "dataset": "Bitcoin days 2020-2024 with SYNTHETIC directions, cases BP01 to BP17",
+ "split": "six half-years 2022-2024, 731 training days each",
+ "metrics": "absolute error against the random walk"
+}

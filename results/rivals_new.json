@@ -1,0 +1,1120 @@
+{
+ "label": "SYNTHETIC, exploratory; 20 draws not used to develop RAMBU; mean and sd over draws",
+ "table": {
+  "RAMBU": {
+   "22 cases": [
+    92.7,
+    2.3
+   ],
+   "all 30 cases": [
+    88.4,
+    1.9
+   ],
+   "none": [
+    92.5,
+    11.4
+   ],
+   "links of 60%": [
+    71.9,
+    13.2
+   ],
+   "links of 65%": [
+    94.7,
+    3.8
+   ],
+   "links of 70%": [
+    97.2,
+    3.8
+   ],
+   "links of 80%": [
+    97.2,
+    3.4
+   ],
+   "extreme sentiment": [
+    96.7,
+    5.0
+   ],
+   "unforeseen shape": [
+    99.2,
+    2.6
+   ],
+   "follows the price": [
+    96.7,
+    8.7
+   ],
+   "size only": [
+    92.5,
+    11.4
+   ],
+   "sentiment 52": [
+    98.3,
+    5.1
+   ],
+   "vanished": [
+    85.8,
+    16.5
+   ],
+   "already in the price": [
+    98.3,
+    7.5
+   ],
+   "new shapes": [
+    76.7,
+    3.1
+   ],
+   "two islands 60": [
+    80.0,
+    22.0
+   ],
+   "two islands 70": [
+    96.7,
+    8.7
+   ],
+   "skewed wave 60": [
+    91.7,
+    12.7
+   ],
+   "skewed wave 70": [
+    96.7,
+    8.7
+   ],
+   "local 60": [
+    15.0,
+    21.6
+   ],
+   "local 70": [
+    77.5,
+    22.5
+   ],
+   "extreme with volatility 60": [
+    58.3,
+    25.1
+   ],
+   "extreme with volatility 70": [
+    97.5,
+    6.1
+   ],
+   "every kind equal": [
+    92.1,
+    1.7
+   ]
+  },
+  "nonlinear Granger": {
+   "22 cases": [
+    84.6,
+    3.1
+   ],
+   "all 30 cases": [
+    65.8,
+    2.5
+   ],
+   "none": [
+    92.5,
+    10.1
+   ],
+   "links of 60%": [
+    78.1,
+    14.5
+   ],
+   "links of 65%": [
+    96.9,
+    3.8
+   ],
+   "links of 70%": [
+    96.9,
+    4.9
+   ],
+   "links of 80%": [
+    97.8,
+    3.8
+   ],
+   "extreme sentiment": [
+    90.4,
+    10.2
+   ],
+   "unforeseen shape": [
+    23.3,
+    17.6
+   ],
+   "follows the price": [
+    90.8,
+    12.7
+   ],
+   "size only": [
+    96.7,
+    6.8
+   ],
+   "sentiment 52": [
+    95.0,
+    12.2
+   ],
+   "vanished": [
+    54.2,
+    9.2
+   ],
+   "already in the price": [
+    95.8,
+    15.2
+   ],
+   "new shapes": [
+    14.0,
+    4.0
+   ],
+   "two islands 60": [
+    17.5,
+    26.8
+   ],
+   "two islands 70": [
+    70.8,
+    24.1
+   ],
+   "skewed wave 60": [
+    3.3,
+    8.7
+   ],
+   "skewed wave 70": [
+    0.8,
+    3.7
+   ],
+   "local 60": [
+    2.5,
+    11.2
+   ],
+   "local 70": [
+    9.2,
+    13.8
+   ],
+   "extreme with volatility 60": [
+    5.8,
+    9.8
+   ],
+   "extreme with volatility 70": [
+    1.7,
+    5.1
+   ],
+   "every kind equal": [
+    78.6,
+    3.0
+   ]
+  },
+  "MAPS": {
+   "22 cases": [
+    82.6,
+    4.1
+   ],
+   "all 30 cases": [
+    74.7,
+    3.5
+   ],
+   "none": [
+    98.3,
+    7.5
+   ],
+   "links of 60%": [
+    41.4,
+    18.9
+   ],
+   "links of 65%": [
+    85.8,
+    9.1
+   ],
+   "links of 70%": [
+    97.2,
+    3.4
+   ],
+   "links of 80%": [
+    98.1,
+    3.3
+   ],
+   "extreme sentiment": [
+    75.4,
+    14.9
+   ],
+   "unforeseen shape": [
+    91.7,
+    10.5
+   ],
+   "follows the price": [
+    97.5,
+    8.2
+   ],
+   "size only": [
+    93.3,
+    10.0
+   ],
+   "sentiment 52": [
+    97.5,
+    6.1
+   ],
+   "vanished": [
+    56.7,
+    8.4
+   ],
+   "already in the price": [
+    71.7,
+    18.8
+   ],
+   "new shapes": [
+    52.9,
+    6.8
+   ],
+   "two islands 60": [
+    41.7,
+    34.4
+   ],
+   "two islands 70": [
+    98.3,
+    5.1
+   ],
+   "skewed wave 60": [
+    42.5,
+    22.6
+   ],
+   "skewed wave 70": [
+    94.2,
+    11.2
+   ],
+   "local 60": [
+    5.8,
+    9.8
+   ],
+   "local 70": [
+    25.0,
+    23.3
+   ],
+   "extreme with volatility 60": [
+    21.7,
+    21.7
+   ],
+   "extreme with volatility 70": [
+    94.2,
+    11.2
+   ],
+   "every kind equal": [
+    81.3,
+    3.2
+   ]
+  },
+  "linear Granger": {
+   "22 cases": [
+    76.4,
+    1.9
+   ],
+   "all 30 cases": [
+    60.6,
+    1.6
+   ],
+   "none": [
+    94.2,
+    12.4
+   ],
+   "links of 60%": [
+    88.6,
+    8.9
+   ],
+   "links of 65%": [
+    96.7,
+    3.8
+   ],
+   "links of 70%": [
+    98.6,
+    2.5
+   ],
+   "links of 80%": [
+    99.2,
+    2.0
+   ],
+   "extreme sentiment": [
+    1.2,
+    3.1
+   ],
+   "unforeseen shape": [
+    1.2,
+    4.1
+   ],
+   "follows the price": [
+    94.2,
+    11.2
+   ],
+   "size only": [
+    95.0,
+    10.9
+   ],
+   "sentiment 52": [
+    96.7,
+    8.7
+   ],
+   "vanished": [
+    47.5,
+    9.8
+   ],
+   "already in the price": [
+    99.2,
+    3.7
+   ],
+   "new shapes": [
+    17.2,
+    3.4
+   ],
+   "two islands 60": [
+    33.3,
+    20.9
+   ],
+   "two islands 70": [
+    93.3,
+    13.7
+   ],
+   "skewed wave 60": [
+    1.7,
+    5.1
+   ],
+   "skewed wave 70": [
+    0.8,
+    3.7
+   ],
+   "local 60": [
+    3.3,
+    8.7
+   ],
+   "local 70": [
+    1.7,
+    5.1
+   ],
+   "extreme with volatility 60": [
+    2.5,
+    8.2
+   ],
+   "extreme with volatility 70": [
+    0.8,
+    3.7
+   ],
+   "every kind equal": [
+    71.5,
+    1.8
+   ]
+  },
+  "transfer entropy": {
+   "22 cases": [
+    87.5,
+    2.5
+   ],
+   "all 30 cases": [
+    71.7,
+    2.7
+   ],
+   "none": [
+    97.5,
+    6.1
+   ],
+   "links of 60%": [
+    67.2,
+    10.9
+   ],
+   "links of 65%": [
+    88.3,
+    7.8
+   ],
+   "links of 70%": [
+    96.4,
+    4.5
+   ],
+   "links of 80%": [
+    98.1,
+    4.1
+   ],
+   "extreme sentiment": [
+    88.8,
+    11.2
+   ],
+   "unforeseen shape": [
+    82.9,
+    15.4
+   ],
+   "follows the price": [
+    96.7,
+    8.7
+   ],
+   "size only": [
+    92.5,
+    8.5
+   ],
+   "sentiment 52": [
+    96.7,
+    8.7
+   ],
+   "vanished": [
+    52.5,
+    9.8
+   ],
+   "already in the price": [
+    95.8,
+    9.2
+   ],
+   "new shapes": [
+    28.1,
+    5.6
+   ],
+   "two islands 60": [
+    27.5,
+    26.1
+   ],
+   "two islands 70": [
+    79.2,
+    20.9
+   ],
+   "skewed wave 60": [
+    5.8,
+    12.4
+   ],
+   "skewed wave 70": [
+    7.5,
+    15.7
+   ],
+   "local 60": [
+    2.5,
+    6.1
+   ],
+   "local 70": [
+    0.8,
+    3.7
+   ],
+   "extreme with volatility 60": [
+    10.0,
+    15.7
+   ],
+   "extreme with volatility 70": [
+    91.7,
+    12.7
+   ],
+   "every kind equal": [
+    83.2,
+    2.3
+   ]
+  }
+ },
+ "RAMBU minus, corrected for 4": {
+  "nonlinear Granger": {
+   "22 cases": [
+    8.07,
+    6.78,
+    9.39
+   ],
+   "all 30 cases": [
+    22.64,
+    21.39,
+    24.06
+   ],
+   "every kind equal": [
+    13.49,
+    12.12,
+    14.92
+   ]
+  },
+  "MAPS": {
+   "22 cases": [
+    10.11,
+    8.26,
+    11.86
+   ],
+   "all 30 cases": [
+    13.75,
+    12.08,
+    15.42
+   ],
+   "every kind equal": [
+    10.79,
+    9.09,
+    12.36
+   ]
+  },
+  "linear Granger": {
+   "22 cases": [
+    16.29,
+    15.04,
+    17.61
+   ],
+   "all 30 cases": [
+    27.81,
+    26.67,
+    29.03
+   ],
+   "every kind equal": [
+    20.64,
+    19.71,
+    21.61
+   ]
+  },
+  "transfer entropy": {
+   "22 cases": [
+    5.19,
+    3.86,
+    6.63
+   ],
+   "all 30 cases": [
+    16.75,
+    15.28,
+    18.28
+   ],
+   "every kind equal": [
+    8.95,
+    7.54,
+    10.4
+   ]
+  }
+ },
+ "RAMBU minus, 95%": {
+  "nonlinear Granger": {
+   "22 cases": [
+    8.07,
+    7.05,
+    9.09
+   ],
+   "all 30 cases": [
+    22.64,
+    21.64,
+    23.75
+   ],
+   "none": [
+    -0.0,
+    -5.83,
+    5.83
+   ],
+   "links of 60%": [
+    -6.11,
+    -11.11,
+    -1.39
+   ],
+   "links of 65%": [
+    -2.22,
+    -3.89,
+    -0.56
+   ],
+   "links of 70%": [
+    0.28,
+    -1.94,
+    2.78
+   ],
+   "links of 80%": [
+    -0.56,
+    -2.5,
+    1.39
+   ],
+   "extreme sentiment": [
+    6.25,
+    1.25,
+    11.67
+   ],
+   "unforeseen shape": [
+    75.83,
+    67.92,
+    83.33
+   ],
+   "follows the price": [
+    5.83,
+    -0.83,
+    12.5
+   ],
+   "size only": [
+    -4.17,
+    -9.17,
+    0.83
+   ],
+   "sentiment 52": [
+    3.33,
+    -1.67,
+    9.17
+   ],
+   "vanished": [
+    31.67,
+    23.33,
+    40.0
+   ],
+   "already in the price": [
+    2.5,
+    -4.17,
+    10.83
+   ],
+   "new shapes": [
+    62.71,
+    60.73,
+    64.69
+   ],
+   "two islands 60": [
+    62.5,
+    49.17,
+    75.0
+   ],
+   "two islands 70": [
+    25.83,
+    15.0,
+    36.67
+   ],
+   "skewed wave 60": [
+    88.33,
+    80.83,
+    95.0
+   ],
+   "skewed wave 70": [
+    95.83,
+    91.67,
+    99.17
+   ],
+   "local 60": [
+    12.5,
+    5.83,
+    20.83
+   ],
+   "local 70": [
+    68.33,
+    56.67,
+    79.17
+   ],
+   "extreme with volatility 60": [
+    52.5,
+    42.5,
+    61.67
+   ],
+   "extreme with volatility 70": [
+    95.83,
+    92.5,
+    98.33
+   ]
+  },
+  "MAPS": {
+   "22 cases": [
+    10.11,
+    8.64,
+    11.52
+   ],
+   "all 30 cases": [
+    13.75,
+    12.42,
+    15.08
+   ],
+   "none": [
+    -5.83,
+    -11.67,
+    0.83
+   ],
+   "links of 60%": [
+    30.56,
+    24.17,
+    36.94
+   ],
+   "links of 65%": [
+    8.89,
+    5.28,
+    12.78
+   ],
+   "links of 70%": [
+    -0.0,
+    -1.94,
+    1.94
+   ],
+   "links of 80%": [
+    -0.83,
+    -3.06,
+    1.39
+   ],
+   "extreme sentiment": [
+    21.25,
+    15.42,
+    27.92
+   ],
+   "unforeseen shape": [
+    7.5,
+    3.33,
+    12.5
+   ],
+   "follows the price": [
+    -0.83,
+    -6.67,
+    4.17
+   ],
+   "size only": [
+    -0.83,
+    -7.5,
+    5.83
+   ],
+   "sentiment 52": [
+    0.83,
+    -2.5,
+    4.17
+   ],
+   "vanished": [
+    29.17,
+    22.5,
+    35.83
+   ],
+   "already in the price": [
+    26.67,
+    16.67,
+    35.83
+   ],
+   "new shapes": [
+    23.75,
+    20.83,
+    26.77
+   ],
+   "two islands 60": [
+    38.33,
+    27.5,
+    50.0
+   ],
+   "two islands 70": [
+    -1.67,
+    -5.0,
+    1.67
+   ],
+   "skewed wave 60": [
+    49.17,
+    38.33,
+    60.0
+   ],
+   "skewed wave 70": [
+    2.5,
+    -1.67,
+    7.5
+   ],
+   "local 60": [
+    9.17,
+    0.83,
+    18.33
+   ],
+   "local 70": [
+    52.5,
+    40.0,
+    64.17
+   ],
+   "extreme with volatility 60": [
+    36.67,
+    28.33,
+    45.0
+   ],
+   "extreme with volatility 70": [
+    3.33,
+    -2.5,
+    9.17
+   ]
+  },
+  "linear Granger": {
+   "22 cases": [
+    16.29,
+    15.3,
+    17.35
+   ],
+   "all 30 cases": [
+    27.81,
+    26.89,
+    28.75
+   ],
+   "none": [
+    -1.67,
+    -8.33,
+    5.0
+   ],
+   "links of 60%": [
+    -16.67,
+    -22.22,
+    -10.56
+   ],
+   "links of 65%": [
+    -1.94,
+    -3.61,
+    -0.28
+   ],
+   "links of 70%": [
+    -1.39,
+    -3.06,
+    0.28
+   ],
+   "links of 80%": [
+    -1.94,
+    -3.61,
+    -0.28
+   ],
+   "extreme sentiment": [
+    95.42,
+    92.92,
+    97.92
+   ],
+   "unforeseen shape": [
+    97.92,
+    95.42,
+    100.0
+   ],
+   "follows the price": [
+    2.5,
+    -4.17,
+    9.17
+   ],
+   "size only": [
+    -2.5,
+    -7.5,
+    1.67
+   ],
+   "sentiment 52": [
+    1.67,
+    -1.67,
+    5.83
+   ],
+   "vanished": [
+    38.33,
+    31.67,
+    45.0
+   ],
+   "already in the price": [
+    -0.83,
+    -5.0,
+    2.5
+   ],
+   "new shapes": [
+    59.48,
+    57.29,
+    61.46
+   ],
+   "two islands 60": [
+    46.67,
+    35.83,
+    57.5
+   ],
+   "two islands 70": [
+    3.33,
+    -3.33,
+    10.0
+   ],
+   "skewed wave 60": [
+    90.0,
+    83.33,
+    95.83
+   ],
+   "skewed wave 70": [
+    95.83,
+    91.67,
+    99.17
+   ],
+   "local 60": [
+    11.67,
+    3.33,
+    20.83
+   ],
+   "local 70": [
+    75.83,
+    66.67,
+    85.0
+   ],
+   "extreme with volatility 60": [
+    55.83,
+    45.83,
+    65.83
+   ],
+   "extreme with volatility 70": [
+    96.67,
+    93.33,
+    99.17
+   ]
+  },
+  "transfer entropy": {
+   "22 cases": [
+    5.19,
+    4.17,
+    6.29
+   ],
+   "all 30 cases": [
+    16.75,
+    15.61,
+    17.94
+   ],
+   "none": [
+    -5.0,
+    -10.83,
+    0.83
+   ],
+   "links of 60%": [
+    4.72,
+    1.39,
+    8.06
+   ],
+   "links of 65%": [
+    6.39,
+    3.06,
+    9.72
+   ],
+   "links of 70%": [
+    0.83,
+    -0.83,
+    2.5
+   ],
+   "links of 80%": [
+    -0.83,
+    -3.06,
+    1.67
+   ],
+   "extreme sentiment": [
+    7.92,
+    3.33,
+    13.75
+   ],
+   "unforeseen shape": [
+    16.25,
+    10.0,
+    23.33
+   ],
+   "follows the price": [
+    0.0,
+    -4.17,
+    5.0
+   ],
+   "size only": [
+    -0.0,
+    -5.83,
+    5.83
+   ],
+   "sentiment 52": [
+    1.67,
+    0.0,
+    4.17
+   ],
+   "vanished": [
+    33.33,
+    25.83,
+    40.83
+   ],
+   "already in the price": [
+    2.5,
+    -2.5,
+    7.5
+   ],
+   "new shapes": [
+    48.54,
+    45.83,
+    51.04
+   ],
+   "two islands 60": [
+    52.5,
+    43.33,
+    62.5
+   ],
+   "two islands 70": [
+    17.5,
+    10.0,
+    25.83
+   ],
+   "skewed wave 60": [
+    85.83,
+    78.33,
+    92.5
+   ],
+   "skewed wave 70": [
+    89.17,
+    81.67,
+    95.0
+   ],
+   "local 60": [
+    12.5,
+    5.83,
+    20.0
+   ],
+   "local 70": [
+    76.67,
+    66.67,
+    85.83
+   ],
+   "extreme with volatility 60": [
+    48.33,
+    37.5,
+    59.17
+   ],
+   "extreme with volatility 70": [
+    5.83,
+    0.0,
+    12.5
+   ]
+  }
+ },
+ "half-years with this mistake, %": {
+  "RAMBU": {
+   "useless covariate advised": 2.6,
+   "useful covariate missed": 9.1
+  },
+  "nonlinear Granger": {
+   "useless covariate advised": 4.7,
+   "useful covariate missed": 29.9
+  },
+  "MAPS": {
+   "useless covariate advised": 4.1,
+   "useful covariate missed": 21.2
+  },
+  "linear Granger": {
+   "useless covariate advised": 4.0,
+   "useful covariate missed": 35.8
+  },
+  "transfer entropy": {
+   "useless covariate advised": 4.0,
+   "useful covariate missed": 24.8
+  }
+ },
+ "false advice, no hint": {
+  "RAMBU": 7.5,
+  "nonlinear Granger": 7.5,
+  "MAPS": 1.7,
+  "linear Granger": 5.8,
+  "transfer entropy": 2.5
+ },
+ "limits": {
+  "RAMBU": 18.0,
+  "nonlinear Granger": 0.017907527616700794,
+  "MAPS": 0.03,
+  "linear Granger": 0.008703779488078617,
+  "transfer entropy": 0.012260980731940506
+ },
+ "ms, median and quartiles": {
+  "RAMBU": [
+   2.2,
+   1.9,
+   2.3
+  ],
+  "linear Granger, published": [
+   1.1,
+   1.1,
+   1.2
+  ],
+  "linear Granger, adapted": [
+   1.4,
+   1.3,
+   1.5
+  ],
+  "nonlinear Granger, published": [
+   1.2,
+   1.2,
+   1.3
+  ],
+  "nonlinear Granger, adapted": [
+   1.2,
+   1.1,
+   1.3
+  ],
+  "transfer entropy": [
+   0.4,
+   0.4,
+   0.5
+  ],
+  "MAPS, published": [
+   1323.7,
+   1298.8,
+   1355.5
+  ],
+  "MAPS, adapted": [
+   1337.1,
+   1309.0,
+   1365.0
+  ],
+  "forest with and without": [
+   494.6,
+   481.9,
+   507.6
+  ]
+ },
+ "T1": true,
+ "T2": true
+}

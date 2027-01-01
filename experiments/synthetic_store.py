@@ -19,7 +19,7 @@ def _file(name):
 
 
 def load(name, case, draw):
-    """Series of one case and draw; name is testing, ablation, comparison or no_hint. Same content as two_covariates.make (sentiment rounded to seven digits)."""
+    """Series of one case and draw; name is testing, ablation, comparison, new_draws or no_hint. Same content as two_covariates.make (sentiment rounded to seven digits)."""
     z = _file(name)
     i = int(np.flatnonzero((z["case"] == case) & (z["draw"] == draw))[0])
     days, size, _, lead = T.real()

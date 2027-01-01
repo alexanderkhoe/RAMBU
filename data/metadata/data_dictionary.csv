@@ -6,8 +6,8 @@ data/real/bitcoin_daily.csv,volatility_30d,number,natural log,Sample standard de
 data/real/bitcoin_daily.csv,sentiment,number,-1 to 1,Mean FinBERT score of the distinct cleaned tweets of this day; empty before 2020
 data/synthetic/SYNTHETIC_*.npz,case,text,,Name of the case; see cases.csv
 data/synthetic/SYNTHETIC_*.npz,draw,integer,,Number of the draw; part of the random seed
-"data/synthetic/SYNTHETIC_testing, ablation, comparison, no_hint.npz",direction_bits,packed bits,1 = rise,"Made direction of every day, first bit 1 December 2017 (numpy.packbits)"
-"data/synthetic/SYNTHETIC_testing, ablation, comparison, no_hint.npz",sentiment,number,-1 to 1,Made sentiment from 1 January 2020 on
+"data/synthetic/SYNTHETIC_testing, ablation, comparison, new_draws, no_hint.npz",direction_bits,packed bits,1 = rise,"Made direction of every day, first bit 1 December 2017 (numpy.packbits)"
+"data/synthetic/SYNTHETIC_testing, ablation, comparison, new_draws, no_hint.npz",sentiment,number,-1 to 1,Made sentiment from 1 January 2020 on
 data/synthetic/SYNTHETIC_delayed_hints.npz,ret,number,no unit,Made daily return; 731 days
 data/synthetic/SYNTHETIC_delayed_hints.npz,sentiment,number,no unit,Made sentiment
 data/synthetic/SYNTHETIC_delayed_hints.npz,log_volatility,number,no unit,Made second covariate that changes slowly

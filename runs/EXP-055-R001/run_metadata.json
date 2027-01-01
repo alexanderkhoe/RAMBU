@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-055",
+ "run_id": "EXP-055-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v5, random forest, linear",
+ "seed": 6300,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T13:42:04+07:00",
+ "completed_at": "2027-01-01T13:53:36+07:00",
+ "duration_seconds": 692,
+ "config_sha256": "e0119bda068d8615c9cd9a463da0cd8f956bfd53041da4a0d6a2279cbb6d39ea",
+ "metrics_sha256": "04ce849fc7ff05d45f20d6836d0a958b1c602b290e440012f66865682b15e5b2",
+ "interpretation": "Part: planted. SYNTHETIC directions on real Bitcoin days or Bitcoin as it is; judged together: F1 to F4 hold, differences small, strict trial slightly better for hints of 53 and 55%. Plan section 41; 09_results/advice_forecast.json",
+ "config": "configs/advice_forecast_1_SYNTHETIC.json",
+ "script": "experiments/advice_forecast.py",
+ "python": "3.12.10",
+ "used_for": "advice and forecast"
+}

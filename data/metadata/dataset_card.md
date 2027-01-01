@@ -26,14 +26,18 @@ The days before 2020 are needed only for the sizes of the moves in the synthetic
 | File | Content |
 |---|---|
 | `cases.csv` | Every case: what tells the direction, how often it is right, and the correct advice |
+| `case_numbers.csv` | The numbers used in the paper (SC01 to SC39, BP01 to BP17) and the names used in code and files |
 | `SYNTHETIC_testing.npz` | 34 cases, draws 271 to 330 |
 | `SYNTHETIC_ablation.npz` | 34 cases, draws 331 to 390 |
 | `SYNTHETIC_comparison.npz` | 22 cases, draws 41 to 70 |
+| `SYNTHETIC_new_draws.npz` | 30 cases, draws 391 to 410, for the comparison with known methods |
 | `SYNTHETIC_no_hint.npz` | Series without a hint, used to set the limit of false advice |
 | `SYNTHETIC_delayed_hints.npz` | 1,600 series whose hint acts two or three days later |
 | `SYNTHETIC_example_draw_271.csv.gz` | One draw of every case as a plain table |
 
-`experiments/synthetic_store.py` reads the files. `experiments/two_covariates.py` makes every series again from its case and draw number, including draws that are not stored here (1 to 10, 71 to 80 and 391 to 450).
+`experiments/synthetic_store.py` reads the files. `experiments/two_covariates.py` makes every series again from its case and draw number, including draws that are not stored here (1 to 10, 71 to 80 and 411 to 450).
+
+The cases BP01 to BP17 are hints planted in the real Bitcoin days: sizes, sentiment and volatility stay as they were and only the directions are made. They are not stored as a file; `experiments/advice_forecast.py` makes them again from their case and repeat number.
 
 **Rounding.** Sentiment is stored with about seven digits to keep the files small, so two days can become equal. All 24,480 stored answers of the final version on the testing and ablation sets come out the same from these files; the strength differs by less than 0.0001. The generator gives the unrounded series.
 

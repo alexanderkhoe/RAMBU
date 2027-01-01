@@ -1,6 +1,7 @@
 runs/*/rows.json
 runs/*/result.json
 my_runs/
+external/
 __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/

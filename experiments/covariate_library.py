@@ -6,7 +6,7 @@ A covariate value has a place u between -1 (lowest) and 1 (highest). Given the l
 the chance of a rise after a value at u is (1 + g(u)) / 2 when rises and falls are equally frequent. The places are then mapped on the real values of sentiment (fast) or 30-day volatility (slow).
 
 Three price series: A Bitcoin itself; B real sizes, a day repeats the direction of the day before with 70%; C real sizes, the direction follows a slow state with 70%.
-Usage: covariate_library.py [catalogue]  (writes 06_data/synthetic/rambu_covariates/; with `catalogue` the daily files are left alone)"""
+Usage: covariate_library.py [catalogue]  (writes data/synthetic/rambu_covariates/; with `catalogue` the daily files are left alone)"""
 import csv
 import datetime as dt
 import json
@@ -18,7 +18,7 @@ import engine as E
 from candidates import bitcoin
 
 DRAWS, BREAK = range(0, 21), dt.date(2022, 7, 1)
-OUT = E.ROOT / "06_data/synthetic/rambu_covariates"
+OUT = E.ROOT / "data/synthetic/rambu_covariates"
 side = lambda u: np.where(u > 0, 1., -1.)
 step = lambda h: lambda u: (2 * h - 1) * side(u)
 smooth = lambda h: lambda u: 2 * (2 * h - 1) * u

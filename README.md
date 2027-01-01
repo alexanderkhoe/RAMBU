@@ -28,8 +28,8 @@ print(advise(result))
 | [`01_method_and_bitcoin`](notebooks/01_method_and_bitcoin.ipynb) | The real data, the method step by step, and its advice on Bitcoin |
 | [`02_testing`](notebooks/02_testing.ipynb) | The synthetic data and how often the advice is right |
 | [`03_ablation`](notebooks/03_ablation.ipynb) | What is lost when one part of RAMBU is taken out |
-| [`04_comparison`](notebooks/04_comparison.ipynb) | RAMBU beside linear and nonlinear Granger tests, MAPS and FEDE |
-| [`05_forecasting_models`](notebooks/05_forecasting_models.ipynb) | Forecasts of the models on Bitcoin, and gains per model group |
+| [`04_comparison`](notebooks/04_comparison.ipynb) | RAMBU beside linear and nonlinear Granger tests, MAPS, FEDE and transfer entropy |
+| [`05_forecasting_models`](notebooks/05_forecasting_models.ipynb) | Forecasts of the models on Bitcoin, gains per model group, and what the advice is worth in forecast error |
 
 Each notebook runs a small part live, makes its tables from the stored runs, and checks them against the stored results. They need no GPU and run in a few minutes; in Google Colab the first cell fetches this repository.
 
@@ -57,18 +57,21 @@ python experiments/rambu_v5_test.py rules         # results/rambu_v5.json
 python experiments/rambu_v5_ablation.py rules     # results/rambu_v5_ablation.json
 python experiments/nonlinear_granger.py rules     # results/nonlinear_granger.json
 python experiments/sota_table.py                  # results/sota_two_versions.*
+python experiments/advice_forecast.py rules       # results/advice_forecast.json
+python experiments/rivals_new.py rules            # results/rivals_new.json
+python experiments/fede_new.py rules              # results/fede_new.json
 python experiments/rerun.py EXP-048-R001          # runs an experiment again, in my_runs/
 ```
 
-The assessments take minutes on a laptop. The forecasts need `requirements-forecast.txt` and take hours. FEDE was run with the code of its author in Google Colab (`experiments/colab_fede.ipynb`, text in Indonesian).
+The assessments take minutes on a laptop. The forecasts need `requirements-forecast.txt` and take hours. FEDE was run with the code of its author, first in Google Colab (`experiments/colab_fede.ipynb`, text in Indonesian) and for the new draws on the laptop (`experiments/fede_new.py`). To run it again, install `lightgbm==4.6.0` and unpack the archive of its author into `external/fede_v1.0.0/src`.
 
 ## Read this before using the results
 
 - **Synthetic data are not market data.** The direction of each day was made to follow a hint; only the sizes of the moves are those of Bitcoin. They test a method and say nothing about the market.
 - Only the forecasts on Bitcoin by the main models (`EXP-008`) followed a protocol fixed in advance. Everything else, including all tests of RAMBU, is exploratory.
-- RAMBU was improved several times on synthetic data. The final version was tested on draws not used before, but the comparison with MAPS and FEDE uses draws on which earlier versions had been judged.
+- RAMBU was improved several times on synthetic data. The final version was tested on draws not used before, but the first comparison with the known methods (`EXP-040` to `EXP-054`) uses draws on which earlier versions had been judged. The second one (`EXP-056`, `EXP-058`) uses 20 draws that played no part in the development.
 - The adapted forms of the known methods, and the decision rules for MAPS and FEDE, are ours and not those of their authors.
-- All runs of the experiments in this package were completed. The whole project registered 340 runs, of which 12 failed, 20 were invalidated, 4 were interrupted and 55 were planned but not started; those belong to other experiments.
+- All runs of the experiments in this package were completed. The whole project registered 352 runs, of which 13 failed, 20 were invalidated, 4 were interrupted and 55 were planned but not started; those belong to other experiments.
 - The study covers one asset, two covariates and the years 2020 to 2024.
 
 ## What is not included

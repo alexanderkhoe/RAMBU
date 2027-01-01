@@ -1,0 +1,57 @@
+number,family,name_in_code,what_tells_the_direction,right_on_percent_of_days,right_advice,used_in
+SC01,no hint,none,nothing,50,random walk,30 cases; 22 compared cases
+SC02,sentiment,sentiment 60,high or low sentiment,60,sentiment,30 cases; 22 compared cases
+SC03,sentiment,sentiment 65,high or low sentiment,65,sentiment,30 cases; 22 compared cases
+SC04,sentiment,sentiment 70,high or low sentiment,70,sentiment,30 cases; 22 compared cases
+SC05,sentiment,sentiment 80,high or low sentiment,80,sentiment,30 cases; 22 compared cases
+SC06,volatility,volatility 60,high or low volatility,60,volatility,30 cases; 22 compared cases
+SC07,volatility,volatility 65,high or low volatility,65,volatility,30 cases; 22 compared cases
+SC08,volatility,volatility 70,high or low volatility,70,volatility,30 cases; 22 compared cases
+SC09,volatility,volatility 80,high or low volatility,80,volatility,30 cases; 22 compared cases
+SC10,only together,both 60,"both covariates together, neither alone",60,both,30 cases; 22 compared cases
+SC11,only together,both 65,"both covariates together, neither alone",65,both,30 cases; 22 compared cases
+SC12,only together,both 70,"both covariates together, neither alone",70,both,30 cases; 22 compared cases
+SC13,only together,both 80,"both covariates together, neither alone",80,both,30 cases; 22 compared cases
+SC14,extreme sentiment,extreme 60,sentiment far from its middle,60,sentiment,30 cases; 22 compared cases
+SC15,extreme sentiment,extreme 70,sentiment far from its middle,70,sentiment,30 cases; 22 compared cases
+SC16,unforeseen shape,unforeseen 70,alternating ranges of sentiment,70,sentiment,30 cases; 22 compared cases
+SC17,unforeseen shape,unforeseen 80,alternating ranges of sentiment,80,sentiment,30 cases; 22 compared cases
+SC18,trap,sentiment 52,high or low sentiment,52,random walk,30 cases; 22 compared cases
+SC19,trap,follows the price,nothing; sentiment follows the price of the same day,80,random walk,30 cases; 22 compared cases
+SC20,trap,size only,nothing; sentiment tells the size of the next movement,70,random walk,30 cases; 22 compared cases
+SC21,trap,already in the price,"the past of the price, which sentiment repeats",70,random walk,30 cases; 22 compared cases
+SC22,trap,vanished,"sentiment, until June 2022",75,"sentiment while it holds, then random walk",30 cases; 22 compared cases
+SC23,new shape,two islands 60,two separate ranges of sentiment,60,sentiment,30 cases
+SC24,new shape,two islands 70,two separate ranges of sentiment,70,sentiment,30 cases
+SC25,new shape,skewed wave 60,skewed wave of sentiment,60,sentiment,30 cases
+SC26,new shape,skewed wave 70,skewed wave of sentiment,70,sentiment,30 cases
+SC27,new shape,local 60,high sentiment only; nothing on other days,60,sentiment,30 cases
+SC28,new shape,local 70,high sentiment only; nothing on other days,70,sentiment,30 cases
+SC29,new shape,extreme with volatility 60,extreme sentiment together with volatility,60,both,30 cases
+SC30,new shape,extreme with volatility 70,extreme sentiment together with volatility,70,both,30 cases
+SC31,linked covariates,linked 0.5 60,sentiment; volatility goes along with it,60,sentiment,additional
+SC32,linked covariates,linked 0.5 70,sentiment; volatility goes along with it,70,sentiment,additional
+SC33,linked covariates,linked 0.8 60,sentiment; volatility goes along with it,60,sentiment,additional
+SC34,linked covariates,linked 0.8 70,sentiment; volatility goes along with it,70,sentiment,additional
+SC35,delayed hint,two days back,sentiment two days before,65,sentiment,additional
+SC36,delayed hint,three days back,sentiment three days before,65,sentiment,additional
+SC37,"weak hint, forecasts only",sentiment 55,high or low sentiment,55,sentiment,additional
+SC38,"weak hint, forecasts only",volatility 55,high or low volatility,55,volatility,additional
+SC39,"weak hint, forecasts only",both 55,"both covariates together, neither alone",55,both,additional
+BP01,no hint,planted none,nothing,50,random walk,EXP-055
+BP02,sentiment,planted sentiment 53,high or low sentiment,53,sentiment,EXP-055
+BP03,sentiment,planted sentiment 55,high or low sentiment,55,sentiment,EXP-055
+BP04,sentiment,planted sentiment 57,high or low sentiment,57,sentiment,EXP-055
+BP05,sentiment,planted sentiment 60,high or low sentiment,60,sentiment,EXP-055
+BP06,sentiment,planted sentiment 65,high or low sentiment,65,sentiment,EXP-055
+BP07,volatility,planted volatility 53,high or low volatility,53,volatility,EXP-055
+BP08,volatility,planted volatility 55,high or low volatility,55,volatility,EXP-055
+BP09,volatility,planted volatility 57,high or low volatility,57,volatility,EXP-055
+BP10,volatility,planted volatility 60,high or low volatility,60,volatility,EXP-055
+BP11,volatility,planted volatility 65,high or low volatility,65,volatility,EXP-055
+BP12,only together,planted both 53,"both covariates together, neither alone",53,both,EXP-055
+BP13,only together,planted both 55,"both covariates together, neither alone",55,both,EXP-055
+BP14,only together,planted both 57,"both covariates together, neither alone",57,both,EXP-055
+BP15,only together,planted both 60,"both covariates together, neither alone",60,both,EXP-055
+BP16,only together,planted both 65,"both covariates together, neither alone",65,both,EXP-055
+BP17,vanished,planted vanished,"sentiment, in the first half of training only",65,random walk,EXP-055

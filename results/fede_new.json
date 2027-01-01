@@ -1,0 +1,179 @@
+{
+ "label": "SYNTHETIC, exploratory; 20 draws; adapted form, limits from EXP-043",
+ "table": {
+  "22 cases": [
+   74.1,
+   3.2
+  ],
+  "all 30 cases": [
+   67.1,
+   2.9
+  ],
+  "none": [
+   95.8,
+   7.4
+  ],
+  "links of 60%": [
+   26.7,
+   10.4
+  ],
+  "links of 65%": [
+   56.9,
+   12.9
+  ],
+  "links of 70%": [
+   77.5,
+   6.9
+  ],
+  "links of 80%": [
+   80.6,
+   4.9
+  ],
+  "extreme sentiment": [
+   67.1,
+   14.7
+  ],
+  "unforeseen shape": [
+   99.2,
+   2.6
+  ],
+  "follows the price": [
+   96.7,
+   6.8
+  ],
+  "size only": [
+   94.2,
+   8.2
+  ],
+  "sentiment 52": [
+   93.3,
+   10.0
+  ],
+  "vanished": [
+   95.0,
+   7.8
+  ],
+  "already in the price": [
+   96.7,
+   6.8
+  ],
+  "new shapes": [
+   48.1,
+   6.2
+  ],
+  "every kind equal": [
+   79.1,
+   2.5
+  ]
+ },
+ "RAMBU minus, corrected for 5": {
+  "22 cases": [
+   18.64,
+   16.67,
+   20.72
+  ],
+  "every kind equal": [
+   13.08,
+   11.54,
+   14.86
+  ]
+ },
+ "RAMBU minus, 95%": {
+  "22 cases": [
+   18.64,
+   17.12,
+   20.23
+  ],
+  "all 30 cases": [
+   21.28,
+   19.94,
+   22.72
+  ],
+  "none": [
+   -3.33,
+   -9.17,
+   2.5
+  ],
+  "links of 60%": [
+   45.28,
+   40.0,
+   51.11
+  ],
+  "links of 65%": [
+   37.78,
+   32.22,
+   43.89
+  ],
+  "links of 70%": [
+   19.72,
+   15.83,
+   23.33
+  ],
+  "links of 80%": [
+   16.67,
+   14.72,
+   18.61
+  ],
+  "extreme sentiment": [
+   29.58,
+   23.33,
+   36.25
+  ],
+  "unforeseen shape": [
+   0.0,
+   -1.67,
+   1.67
+  ],
+  "follows the price": [
+   -0.0,
+   -5.83,
+   5.0
+  ],
+  "size only": [
+   -1.67,
+   -5.83,
+   2.5
+  ],
+  "sentiment 52": [
+   5.0,
+   0.83,
+   10.0
+  ],
+  "vanished": [
+   -9.17,
+   -16.67,
+   -1.67
+  ],
+  "already in the price": [
+   1.67,
+   -3.33,
+   5.83
+  ],
+  "new shapes": [
+   28.54,
+   26.04,
+   31.15
+  ],
+  "every kind equal": [
+   13.08,
+   11.85,
+   14.4
+  ]
+ },
+ "useless covariate advised": 4.1,
+ "useful covariate missed": 29.0,
+ "false advice, no hint": 4.2,
+ "ms, median and quartiles": {
+  "RAMBU": [
+   2.3,
+   2.2,
+   2.4
+  ],
+  "FEDE": [
+   185.5,
+   183.2,
+   193.1
+  ]
+ },
+ "T3": true
+}

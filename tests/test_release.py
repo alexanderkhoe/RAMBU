@@ -42,7 +42,7 @@ def test_bitcoin_as_stored():
 
 
 def test_stored_series_equal_generator():
-    for name in ("testing", "ablation", "comparison", "no_hint"):
+    for name in ("testing", "ablation", "comparison", "new_draws", "no_hint"):
         pairs = S.draws(name)
         for c, k in pairs[:: max(1, len(pairs) // 12)]:
             a, b = S.load(name, c, k), make(c, k)

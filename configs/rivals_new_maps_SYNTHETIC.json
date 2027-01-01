@@ -1,0 +1,1 @@
+{"what": "maps", "workers": 5, "parts": [{"part": "maps", "cases": "all", "draws": [391, 411]}], "dataset": "SYNTHETIC two covariates", "split": "half-years 2022-2024", "metrics": "share exactly right"}
