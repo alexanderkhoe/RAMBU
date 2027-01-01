@@ -1,0 +1,38 @@
+case,kind,hint_right_on_share_of_days,what_tells_the_direction_of_the_next_day,correct_advice_half_years_1_2,correct_advice_half_years_3_to_6,in_testing_and_ablation,in_comparison
+none,none,0.5,nothing tells the direction,random walk,random walk,yes,yes
+sentiment 55,sentiment,0.55,high or low sentiment,not scored (weak),not scored (weak),no,no
+sentiment 60,sentiment,0.6,high or low sentiment,sentiment,sentiment,yes,yes
+sentiment 65,sentiment,0.65,high or low sentiment,sentiment,sentiment,yes,yes
+sentiment 70,sentiment,0.7,high or low sentiment,sentiment,sentiment,yes,yes
+sentiment 80,sentiment,0.8,high or low sentiment,sentiment,sentiment,yes,yes
+volatility 55,volatility,0.55,high or low volatility,not scored (weak),not scored (weak),no,no
+volatility 60,volatility,0.6,high or low volatility,volatility,volatility,yes,yes
+volatility 65,volatility,0.65,high or low volatility,volatility,volatility,yes,yes
+volatility 70,volatility,0.7,high or low volatility,volatility,volatility,yes,yes
+volatility 80,volatility,0.8,high or low volatility,volatility,volatility,yes,yes
+both 55,both,0.55,sentiment and volatility together; neither alone,not scored (weak),not scored (weak),no,no
+both 60,both,0.6,sentiment and volatility together; neither alone,volatility and sentiment,volatility and sentiment,yes,yes
+both 65,both,0.65,sentiment and volatility together; neither alone,volatility and sentiment,volatility and sentiment,yes,yes
+both 70,both,0.7,sentiment and volatility together; neither alone,volatility and sentiment,volatility and sentiment,yes,yes
+both 80,both,0.8,sentiment and volatility together; neither alone,volatility and sentiment,volatility and sentiment,yes,yes
+follows the price,echo,0.8,trap: sentiment follows the price of the same day,random walk,random walk,yes,yes
+size only,size,0.7,"trap: sentiment tells the size of the move, not its direction",random walk,random walk,yes,yes
+sentiment 52,sentiment,0.52,high or low sentiment,random walk,random walk,yes,yes
+vanished,vanished,0.75,"high or low sentiment until 30 June 2022, nothing afterwards",sentiment,random walk,yes,yes
+already in the price,own,0.7,"trap: the past of the price tells the direction, sentiment only repeats it",random walk,random walk,yes,yes
+extreme 60,extreme,0.6,sentiment far from its middle,sentiment,sentiment,yes,yes
+extreme 70,extreme,0.7,sentiment far from its middle,sentiment,sentiment,yes,yes
+unforeseen 70,bands,0.7,alternating ranges of sentiment,sentiment,sentiment,yes,yes
+unforeseen 80,bands,0.8,alternating ranges of sentiment,sentiment,sentiment,yes,yes
+two islands 60,islands,0.6,two separate ranges of sentiment,sentiment,sentiment,yes,no
+two islands 70,islands,0.7,two separate ranges of sentiment,sentiment,sentiment,yes,no
+skewed wave 60,wave,0.6,a skewed wave of sentiment,sentiment,sentiment,yes,no
+skewed wave 70,wave,0.7,a skewed wave of sentiment,sentiment,sentiment,yes,no
+local 60,local,0.6,only on days with high sentiment,sentiment,sentiment,yes,no
+local 70,local,0.7,only on days with high sentiment,sentiment,sentiment,yes,no
+extreme with volatility 60,mixed,0.6,extreme sentiment together with volatility,volatility and sentiment,volatility and sentiment,yes,no
+extreme with volatility 70,mixed,0.7,extreme sentiment together with volatility,volatility and sentiment,volatility and sentiment,yes,no
+linked 0.5 60,linked,0.6,high or low sentiment; volatility is correlated with it,sentiment,sentiment,yes,no
+linked 0.5 70,linked,0.7,high or low sentiment; volatility is correlated with it,sentiment,sentiment,yes,no
+linked 0.8 60,linked,0.6,high or low sentiment; volatility is correlated with it,sentiment,sentiment,yes,no
+linked 0.8 70,linked,0.7,high or low sentiment; volatility is correlated with it,sentiment,sentiment,yes,no

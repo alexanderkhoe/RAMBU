@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-041",
+ "run_id": "EXP-041-R005",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v2 and seven trained models",
+ "seed": 79,
+ "status": "COMPLETED",
+ "started_at": "2026-12-31T23:01:38+07:00",
+ "completed_at": "2026-12-31T23:22:07+07:00",
+ "duration_seconds": 1229,
+ "config_sha256": "efe6fb5eef82283dbb50168d413eb71aa83ecd4e76e55cfed3ea51f7a17132d8",
+ "metrics_sha256": "a2197b8a1a0409e1296e2edc90ca51e6c7597d0bb893ec886b50df361fbeb616",
+ "interpretation": "SYNTHETIC. All five runs together: G1, G2, G4 hold, G3 fails (strength explains, does not improve advice for simple models). Plan section 28b.",
+ "config": "configs/strength_5_SYNTHETIC.json",
+ "script": "experiments/strength_test.py",
+ "python": "3.12.10",
+ "used_for": "limits of strength (learning)"
+}

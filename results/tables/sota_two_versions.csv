@@ -1,0 +1,10 @@
+method,version,note,all_mean,all_sd,weak_mean,weak_sd,extreme_mean,extreme_sd,unforeseen_mean,unforeseen_sd,vanished_mean,vanished_sd,both_mean,both_sd,v5_minus,low,high
+RAMBU v5,this work,,93.3,2.7,78.0,14.6,95.6,8.4,96.9,5.1,88.9,14.1,92.2,6.3,,,
+Linear test after Granger's definition,as published,[1],59.5,2.9,62.0,6.0,5.3,8.3,2.8,5.5,51.7,8.0,1.8,3.0,33.79,31.89,35.98
+Linear test after Granger's definition,adapted,product of the two covariates added,76.0,2.4,88.9,8.5,4.2,7.2,1.7,4.0,51.1,6.1,96.4,4.3,17.25,15.59,19.14
+Nonlinear Granger test,as published,[2],51.5,4.0,12.0,10.6,30.0,16.8,13.9,11.6,66.1,12.7,0.1,0.8,41.79,39.22,44.39
+Nonlinear Granger test,adapted,"direction and ranks, additive form, both covariates asked together",85.8,3.4,82.0,12.5,89.2,13.5,31.7,19.0,55.6,10.1,93.2,5.7,7.45,5.58,9.34
+MAPS,as published,[3],50.5,3.5,13.1,10.2,16.1,13.3,3.9,5.2,75.0,12.9,21.5,6.8,42.78,40.83,44.82
+MAPS,adapted,"ranks, one past day",85.5,2.7,56.7,14.9,78.9,14.6,95.0,8.1,58.9,10.5,80.4,9.4,7.75,5.86,9.57
+FEDE,as published,[4],40.0,2.3,2.8,3.5,15.0,9.4,46.7,10.2,85.6,14.3,10.0,4.5,53.28,51.62,54.9
+FEDE,adapted,"direction, fall of the error one day ahead instead of its entropy measure",75.2,2.2,29.6,12.2,68.6,13.6,97.5,3.9,91.1,12.9,48.9,8.0,18.13,16.67,19.65

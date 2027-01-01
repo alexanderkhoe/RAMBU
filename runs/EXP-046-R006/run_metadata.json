@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-046",
+ "run_id": "EXP-046-R006",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v4 and known tests",
+ "seed": 4600,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T01:41:31+07:00",
+ "completed_at": "2027-01-01T01:46:48+07:00",
+ "duration_seconds": 317,
+ "config_sha256": "05eb5d6aa9e43c6688d01ac635c52a72cb1b6c37161a31184bb6a16748c91d0f",
+ "metrics_sha256": "fbf918e59126f7a25ede669866124ad879e208e8278b42a7dd58b544cf94eb6b",
+ "interpretation": "Timing provisional: other programs were used on the computer during this run; repeat on an idle computer. Order of size is clear.",
+ "config": "configs/rambu_sota_6_SYNTHETIC.json",
+ "script": "experiments/rambu_sota.py",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}

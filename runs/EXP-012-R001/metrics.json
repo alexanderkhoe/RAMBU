@@ -1,0 +1,10 @@
+{
+ "metrics": {
+  "naive_mae": 0.02612796910575657,
+  "validation_days": 184,
+  "rf_P_best_mae": 0.026019534750726606,
+  "rf_PS_best_mae": 0.026046621949285798,
+  "rf_PV_best_mae": 0.02601782675102104,
+  "rf_PSV_best_mae": 0.026005104104468
+ }
+}

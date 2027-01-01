@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-048",
+ "run_id": "EXP-048-R002",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v4 and v5",
+ "seed": 271,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T03:52:02+07:00",
+ "completed_at": "2027-01-01T03:54:42+07:00",
+ "duration_seconds": 160,
+ "config_sha256": "535900c96d1b6dbe1580b9343539b89685c0a3ca3e1bcdc0b360584f3fc9f81b",
+ "metrics_sha256": "335eb1ec36db3fd0d7ddefabcf0037a0c56caed5a09a454ec122275a237053e2",
+ "interpretation": "Advice for the three cases of 55% that V3 names and R001 had left out; computed before any rule result was seen. V1 to V3 hold.",
+ "config": "configs/rambu_v5_test_2_SYNTHETIC.json",
+ "script": "experiments/rambu_v5_test.py",
+ "python": "3.12.10",
+ "used_for": "test of RAMBU"
+}

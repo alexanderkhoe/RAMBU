@@ -1,0 +1,28 @@
+{
+ "workers": 5,
+ "draws": {
+  "calibrate": [
+   2001,
+   2201
+  ],
+  "evaluate": [
+   331,
+   391
+  ],
+  "linked": [
+   331,
+   391
+  ],
+  "late": [
+   400,
+   800
+  ],
+  "weak": [
+   331,
+   341
+  ]
+ },
+ "dataset": "SYNTHETIC two covariates",
+ "split": "half-years 2022-2024",
+ "metrics": "share exactly right"
+}

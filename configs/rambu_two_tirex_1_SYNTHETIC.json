@@ -1,0 +1,16 @@
+{
+ "part": "forecast",
+ "draws": [
+  1
+ ],
+ "models": [
+  "tirex"
+ ],
+ "cases": [
+  "none",
+  "sentiment 70",
+  "volatility 70",
+  "both 70"
+ ],
+ "workers": 1
+}

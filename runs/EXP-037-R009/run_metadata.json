@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-037",
+ "run_id": "EXP-037-R009",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "tirex",
+ "seed": 1,
+ "status": "COMPLETED",
+ "started_at": "2026-12-31T17:27:47+07:00",
+ "completed_at": "2026-12-31T17:46:48+07:00",
+ "duration_seconds": 1141,
+ "config_sha256": "5a3f24773618942e6d0fedebf4d462fd9506b9448468172d2ad00776d3c7d8ac",
+ "metrics_sha256": "04070397a23aa422e43c41755c4a96a2aa34c205f5518cac3ffee1c81bde53ad",
+ "interpretation": "Three draws together (R007-R009): TiRex-2 not shown to beat the random walk at 70% in any case; random forest gains 1.9 to 5.7% on the same draws. Known covariates, no training.",
+ "config": "configs/rambu_two_tirex_3_SYNTHETIC.json",
+ "script": "experiments/rambu_two.py",
+ "python": "3.12.10",
+ "used_for": "limits of strength (learning)"
+}

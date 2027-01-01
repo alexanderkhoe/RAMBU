@@ -1,0 +1,19 @@
+{
+ "workers": 5,
+ "dataset": "SYNTHETIC, two covariates (two_covariates.py)",
+ "split": "six half-years 2022-2024, 731 training days each",
+ "metrics": "share of half-years with exactly the right covariates advised",
+ "methods": [
+  "M1",
+  "M2"
+ ],
+ "parts": [
+  {
+   "part": "evaluate",
+   "draws": [
+    61,
+    71
+   ]
+  }
+ ]
+}

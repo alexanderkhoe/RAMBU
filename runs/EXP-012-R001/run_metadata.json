@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-012",
+ "run_id": "EXP-012-R001",
+ "kind": "exploratory",
+ "synthetic": false,
+ "model": "rf",
+ "seed": 42,
+ "status": "COMPLETED",
+ "started_at": "2026-12-30T11:29:26+07:00",
+ "completed_at": "2026-12-30T11:31:26+07:00",
+ "duration_seconds": 120,
+ "config_sha256": "f4feee36dc768ce3aa92d625b5d72684319b010cc05b1964fa15ef5bd26ab5e8",
+ "metrics_sha256": "8a536e225c552d197084d186f6b6a5d5129f976f9e0a293995296df63351e2e8",
+ "interpretation": "Tuning on Jul-Dec 2021 only; best validation errors are within 0.5% of the random walk.",
+ "config": "configs/tune_rf.json",
+ "script": "experiments/tune.py",
+ "python": "3.12.10",
+ "used_for": "Table 1: models on Bitcoin"
+}

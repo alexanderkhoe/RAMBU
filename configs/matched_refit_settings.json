@@ -1,0 +1,87 @@
+{
+ "source_runs": [
+  "EXP-022-R025",
+  "EXP-024-R001"
+ ],
+ "rule": "common: lowest validation MAE relative to the random walk, mean over the three rules, first on ties; main: settings of the main study for past returns",
+ "common": {
+  "ridge": {
+   "window": 7,
+   "penalty": 100
+  },
+  "xgb": {
+   "window": 14,
+   "lr": 0.01,
+   "depth": 3,
+   "trees": 150,
+   "child": 1
+  },
+  "rf": {
+   "window": 7,
+   "depth": null,
+   "leaf": 50,
+   "share": 0.6
+  },
+  "tide": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "lstm": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.3,
+   "lr": 0.003,
+   "epochs": 10
+  },
+  "nbeats": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  }
+ },
+ "main": {
+  "ridge": {
+   "window": 7,
+   "penalty": 1000
+  },
+  "xgb": {
+   "window": 14,
+   "lr": 0.01,
+   "depth": 2,
+   "trees": 50,
+   "child": 1
+  },
+  "rf": {
+   "window": 14,
+   "depth": 6,
+   "leaf": 20,
+   "share": 0.3
+  },
+  "tide": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "lstm": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "nbeats": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  }
+ }
+}

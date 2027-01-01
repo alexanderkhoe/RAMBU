@@ -1,0 +1,8 @@
+-r requirements.txt
+# forecasting models; versions of the study (Windows, Python 3.12, CPU)
+darts==0.48.1
+torch==2.15.0
+scikit-learn==1.10.0
+xgboost==3.4.1
+pytorch-lightning
+tirex-2==0.5.0

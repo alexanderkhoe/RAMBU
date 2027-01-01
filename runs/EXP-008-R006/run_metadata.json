@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-008",
+ "run_id": "EXP-008-R006",
+ "kind": "confirmatory",
+ "synthetic": false,
+ "model": "tirex",
+ "seed": 42,
+ "status": "COMPLETED",
+ "started_at": "2026-12-29T23:07:05+07:00",
+ "completed_at": "2026-12-29T23:23:48+07:00",
+ "duration_seconds": 1003,
+ "config_sha256": "7192fa79a9e27e9098c500d23b923369471530be08d77e04f7d3195fb61d38d3",
+ "metrics_sha256": "8b66492b0f113d968586dff87f58b5d66a46159bfe3335dd23e2e222a631f029",
+ "interpretation": "TiRex-2 does not beat the random walk and hardly reacts to sentiment or volatility.",
+ "config": "configs/test_tirex.json",
+ "script": "experiments/run_test.py",
+ "python": "3.12.10",
+ "used_for": "Table 1: models on Bitcoin"
+}

@@ -1,0 +1,1 @@
+{"models": ["ridge", "xgb", "nbeats", "lstm"], "settings": "configs/protocol_e_settings.json"}

@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-046",
+ "run_id": "EXP-046-R002",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v4 and known tests",
+ "seed": 4600,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T00:47:30+07:00",
+ "completed_at": "2027-01-01T01:10:45+07:00",
+ "duration_seconds": 1395,
+ "config_sha256": "039cc29b37d7bb9457e980ebe07d29f518e70e9d416c555505fc0b863236f77b",
+ "metrics_sha256": "ec497b8d32072bc78af030f73c274925a9a0d05683812cfadbce720e7fbbdb34",
+ "interpretation": "",
+ "config": "configs/rambu_sota_2_SYNTHETIC.json",
+ "script": "experiments/rambu_sota.py",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}

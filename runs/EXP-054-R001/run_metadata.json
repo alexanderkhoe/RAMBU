@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-054",
+ "run_id": "EXP-054-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v5 and nonlinear Granger test P1-P4",
+ "seed": 391,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T10:13:13+07:00",
+ "completed_at": "2027-01-01T10:18:34+07:00",
+ "duration_seconds": 321,
+ "config_sha256": "3f8f818e5de406347dd812e6b6ffc2bd92ba4345074124d68c87f0fb096d0e08",
+ "metrics_sha256": "ab14211fd30b869ce93b8cd7e640c9a97d62c9dd025c394bc8c6954c77212393",
+ "interpretation": "SYNTHETIC. v5 is right more often than four forms of the published nonlinear Granger test. The lead over the best form comes from the unforeseen shape and the vanished hint; without them no difference is shown, and that form is better on hints of 60%.",
+ "config": "configs/nonlinear_granger_SYNTHETIC.json",
+ "script": "experiments/nonlinear_granger.py",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}

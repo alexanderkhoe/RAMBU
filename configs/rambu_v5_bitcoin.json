@@ -1,0 +1,1 @@
+{"workers": 5, "repeats": 200, "dataset": "Bitcoin daily returns, tweet sentiment, 30-day volatility, 2020-2024", "split": "six half-years 2022-2024, last 731 days, all of 2020-2024", "metrics": "advised covariates per window", "planted": "SYNTHETIC directions"}

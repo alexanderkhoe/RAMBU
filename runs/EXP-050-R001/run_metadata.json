@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-050",
+ "run_id": "EXP-050-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v5 and known tests",
+ "seed": 4600,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T03:59:52+07:00",
+ "completed_at": "2027-01-01T04:05:09+07:00",
+ "duration_seconds": 317,
+ "config_sha256": "8ea0be20466b48151db5beae0a8b0fb1d882788dc1dbaab80e44818d0801908f",
+ "metrics_sha256": "a9e5ef3b03c84f50b19cb5837c830cdf11a6795c91e8ff6c6c1409e00e3c62e4",
+ "interpretation": "S1 to S3 hold for v5; not a fresh test, v5 was designed after v4 was judged on these draws.",
+ "config": "configs/rambu_v5_sota_1_SYNTHETIC.json",
+ "script": "experiments/rambu_sota.py",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}

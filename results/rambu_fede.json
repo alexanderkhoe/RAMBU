@@ -1,0 +1,772 @@
+{
+ "label": "SYNTHETIC, exploratory; Colab",
+ "draws": 30,
+ "v2": {
+  "limit": 0.01333516550145713,
+  "all": 84.1,
+  "without unforeseen shape": 92.4,
+  "none": 98.3,
+  "links of 60%": 75.4,
+  "links of 65%": 92.2,
+  "links of 70%": 97.6,
+  "links of 80%": 98.9,
+  "extreme sentiment": 95.0,
+  "unforeseen shape": 1.7,
+  "broken": 93.3,
+  "per case": {
+   "none": 98.3,
+   "sentiment 60": 87.2,
+   "sentiment 65": 95.0,
+   "sentiment 70": 96.7,
+   "sentiment 80": 97.8,
+   "volatility 60": 72.8,
+   "volatility 65": 90.6,
+   "volatility 70": 96.1,
+   "volatility 80": 98.9,
+   "both 60": 66.1,
+   "both 65": 91.1,
+   "both 70": 100.0,
+   "both 80": 100.0,
+   "follows the price": 95.6,
+   "size only": 94.4,
+   "sentiment 52": 94.4,
+   "vanished": 85.6,
+   "already in the price": 96.7,
+   "extreme 60": 92.2,
+   "extreme 70": 97.8,
+   "unforeseen 70": 2.8,
+   "unforeseen 80": 0.6
+  },
+  "advised when nothing helps": 1.7
+ },
+ "F1": {
+  "post hoc": false,
+  "limits": [
+   0.0265,
+   0.0294,
+   0.03
+  ],
+  "advised without a hint, calibration": 5.0,
+  "all": 40.0,
+  "none": 93.9,
+  "links of 60%": 2.8,
+  "links of 65%": 6.1,
+  "links of 70%": 15.0,
+  "links of 80%": 42.0,
+  "extreme sentiment": 15.0,
+  "unforeseen shape": 46.7,
+  "broken": 93.0,
+  "per case": {
+   "none": 93.9,
+   "sentiment 60": 2.8,
+   "sentiment 65": 11.7,
+   "sentiment 70": 28.3,
+   "sentiment 80": 78.3,
+   "volatility 60": 2.2,
+   "volatility 65": 3.3,
+   "volatility 70": 10.6,
+   "volatility 80": 20.6,
+   "both 60": 3.3,
+   "both 65": 3.3,
+   "both 70": 6.1,
+   "both 80": 27.2,
+   "follows the price": 95.6,
+   "size only": 96.1,
+   "sentiment 52": 94.4,
+   "vanished": 85.6,
+   "already in the price": 93.3,
+   "extreme 60": 6.1,
+   "extreme 70": 23.9,
+   "unforeseen 70": 17.8,
+   "unforeseen 80": 75.6
+  },
+  "v2 minus, all": [
+   44.12,
+   42.88,
+   45.3
+  ],
+  "v2 minus, groups": {
+   "none": [
+    4.44,
+    -0.56,
+    9.44
+   ],
+   "links of 60%": [
+    72.59,
+    66.85,
+    77.59
+   ],
+   "links of 65%": [
+    86.11,
+    81.85,
+    89.81
+   ],
+   "links of 70%": [
+    82.59,
+    79.44,
+    85.74
+   ],
+   "links of 80%": [
+    56.85,
+    52.59,
+    60.93
+   ],
+   "extreme sentiment": [
+    80.0,
+    75.83,
+    84.17
+   ],
+   "unforeseen shape": [
+    -45.0,
+    -49.72,
+    -40.28
+   ],
+   "broken": [
+    0.33,
+    -2.56,
+    3.22
+   ]
+  }
+ },
+ "F2": {
+  "post hoc": false,
+  "limits": [
+   0.0052,
+   0.0073,
+   0.0071
+  ],
+  "advised without a hint, calibration": 4.9,
+  "all": 37.9,
+  "none": 93.3,
+  "links of 60%": 2.6,
+  "links of 65%": 5.6,
+  "links of 70%": 13.3,
+  "links of 80%": 34.8,
+  "extreme sentiment": 14.2,
+  "unforeseen shape": 44.7,
+  "broken": 90.7,
+  "per case": {
+   "none": 93.3,
+   "sentiment 60": 3.9,
+   "sentiment 65": 11.1,
+   "sentiment 70": 26.7,
+   "sentiment 80": 77.8,
+   "volatility 60": 0.6,
+   "volatility 65": 2.8,
+   "volatility 70": 9.4,
+   "volatility 80": 6.1,
+   "both 60": 3.3,
+   "both 65": 2.8,
+   "both 70": 3.9,
+   "both 80": 20.6,
+   "follows the price": 90.0,
+   "size only": 92.2,
+   "sentiment 52": 92.2,
+   "vanished": 86.7,
+   "already in the price": 92.2,
+   "extreme 60": 4.4,
+   "extreme 70": 23.9,
+   "unforeseen 70": 20.6,
+   "unforeseen 80": 68.9
+  },
+  "v2 minus, all": [
+   46.24,
+   44.85,
+   47.65
+  ],
+  "v2 minus, groups": {
+   "none": [
+    5.0,
+    0.56,
+    10.0
+   ],
+   "links of 60%": [
+    72.78,
+    67.22,
+    77.78
+   ],
+   "links of 65%": [
+    86.67,
+    82.41,
+    90.37
+   ],
+   "links of 70%": [
+    84.26,
+    81.11,
+    87.22
+   ],
+   "links of 80%": [
+    64.07,
+    60.93,
+    67.22
+   ],
+   "extreme sentiment": [
+    80.83,
+    76.67,
+    85.0
+   ],
+   "unforeseen shape": [
+    -43.06,
+    -48.89,
+    -36.94
+   ],
+   "broken": [
+    2.67,
+    -0.78,
+    5.78
+   ]
+  }
+ },
+ "F3": {
+  "post hoc": false,
+  "limits": [
+   0.2615,
+   0.3069,
+   0.2688
+  ],
+  "advised without a hint, calibration": 4.9,
+  "all": 25.1,
+  "none": 95.0,
+  "links of 60%": 0.2,
+  "links of 65%": 1.1,
+  "links of 70%": 1.3,
+  "links of 80%": 1.5,
+  "extreme sentiment": 0.0,
+  "unforeseen shape": 0.0,
+  "broken": 89.0,
+  "per case": {
+   "none": 95.0,
+   "sentiment 60": 0.0,
+   "sentiment 65": 0.0,
+   "sentiment 70": 0.0,
+   "sentiment 80": 0.0,
+   "volatility 60": 0.0,
+   "volatility 65": 2.8,
+   "volatility 70": 3.9,
+   "volatility 80": 4.4,
+   "both 60": 0.6,
+   "both 65": 0.6,
+   "both 70": 0.0,
+   "both 80": 0.0,
+   "follows the price": 94.4,
+   "size only": 96.1,
+   "sentiment 52": 92.2,
+   "vanished": 65.6,
+   "already in the price": 96.7,
+   "extreme 60": 0.0,
+   "extreme 70": 0.0,
+   "unforeseen 70": 0.0,
+   "unforeseen 80": 0.0
+  },
+  "v2 minus, all": [
+   59.02,
+   57.88,
+   60.08
+  ],
+  "v2 minus, groups": {
+   "none": [
+    3.33,
+    -1.67,
+    8.89
+   ],
+   "links of 60%": [
+    75.19,
+    69.44,
+    80.0
+   ],
+   "links of 65%": [
+    91.11,
+    87.04,
+    94.44
+   ],
+   "links of 70%": [
+    96.3,
+    94.26,
+    98.15
+   ],
+   "links of 80%": [
+    97.41,
+    95.93,
+    98.77
+   ],
+   "extreme sentiment": [
+    95.0,
+    91.67,
+    97.78
+   ],
+   "unforeseen shape": [
+    1.67,
+    0.28,
+    3.33
+   ],
+   "broken": [
+    4.33,
+    1.22,
+    7.11
+   ]
+  }
+ },
+ "F4 return": {
+  "post hoc": false,
+  "limits": [
+   0.0034,
+   0.0085,
+   0.007
+  ],
+  "advised without a hint, calibration": 4.8,
+  "all": 34.9,
+  "none": 93.3,
+  "links of 60%": 3.9,
+  "links of 65%": 9.3,
+  "links of 70%": 15.7,
+  "links of 80%": 30.6,
+  "extreme sentiment": 5.8,
+  "unforeseen shape": 17.5,
+  "broken": 89.8,
+  "per case": {
+   "none": 93.3,
+   "sentiment 60": 1.1,
+   "sentiment 65": 3.9,
+   "sentiment 70": 10.6,
+   "sentiment 80": 35.0,
+   "volatility 60": 8.9,
+   "volatility 65": 21.7,
+   "volatility 70": 35.0,
+   "volatility 80": 51.7,
+   "both 60": 1.7,
+   "both 65": 2.2,
+   "both 70": 1.7,
+   "both 80": 5.0,
+   "follows the price": 93.3,
+   "size only": 94.4,
+   "sentiment 52": 95.0,
+   "vanished": 75.6,
+   "already in the price": 90.6,
+   "extreme 60": 1.1,
+   "extreme 70": 10.6,
+   "unforeseen 70": 6.1,
+   "unforeseen 80": 28.9
+  },
+  "v2 minus, all": [
+   49.24,
+   47.63,
+   50.83
+  ],
+  "v2 minus, groups": {
+   "none": [
+    5.0,
+    1.67,
+    8.33
+   ],
+   "links of 60%": [
+    71.48,
+    65.74,
+    76.67
+   ],
+   "links of 65%": [
+    82.96,
+    77.96,
+    86.85
+   ],
+   "links of 70%": [
+    81.85,
+    78.7,
+    85.0
+   ],
+   "links of 80%": [
+    68.33,
+    64.26,
+    72.59
+   ],
+   "extreme sentiment": [
+    89.17,
+    84.17,
+    93.33
+   ],
+   "unforeseen shape": [
+    -15.83,
+    -21.67,
+    -10.56
+   ],
+   "broken": [
+    3.56,
+    0.44,
+    6.89
+   ]
+  }
+ },
+ "F4 direction": {
+  "post hoc": false,
+  "limits": [
+   -0.0085,
+   -0.0023,
+   -0.0062
+  ],
+  "advised without a hint, calibration": 4.9,
+  "all": 55.8,
+  "none": 95.6,
+  "links of 60%": 13.3,
+  "links of 65%": 23.7,
+  "links of 70%": 47.8,
+  "links of 80%": 71.7,
+  "extreme sentiment": 29.2,
+  "unforeseen shape": 68.9,
+  "broken": 93.4,
+  "per case": {
+   "none": 95.6,
+   "sentiment 60": 5.6,
+   "sentiment 65": 14.4,
+   "sentiment 70": 60.6,
+   "sentiment 80": 96.7,
+   "volatility 60": 31.1,
+   "volatility 65": 55.6,
+   "volatility 70": 77.2,
+   "volatility 80": 82.2,
+   "both 60": 3.3,
+   "both 65": 1.1,
+   "both 70": 5.6,
+   "both 80": 36.1,
+   "follows the price": 92.2,
+   "size only": 93.3,
+   "sentiment 52": 95.6,
+   "vanished": 95.0,
+   "already in the price": 91.1,
+   "extreme 60": 6.1,
+   "extreme 70": 52.2,
+   "unforeseen 70": 40.6,
+   "unforeseen 80": 97.2
+  },
+  "v2 minus, all": [
+   28.28,
+   26.72,
+   29.85
+  ],
+  "v2 minus, groups": {
+   "none": [
+    2.78,
+    -1.11,
+    6.67
+   ],
+   "links of 60%": [
+    62.04,
+    56.67,
+    67.22
+   ],
+   "links of 65%": [
+    68.52,
+    63.7,
+    72.96
+   ],
+   "links of 70%": [
+    49.81,
+    45.0,
+    54.63
+   ],
+   "links of 80%": [
+    27.22,
+    23.7,
+    30.56
+   ],
+   "extreme sentiment": [
+    65.83,
+    60.56,
+    71.39
+   ],
+   "unforeseen shape": [
+    -67.22,
+    -71.39,
+    -62.5
+   ],
+   "broken": [
+    -0.11,
+    -3.0,
+    2.56
+   ]
+  }
+ },
+ "day one return": {
+  "post hoc": true,
+  "limits": [
+   0.0228,
+   0.0206,
+   0.0241
+  ],
+  "advised without a hint, calibration": 5.0,
+  "all": 53.9,
+  "none": 97.8,
+  "links of 60%": 6.3,
+  "links of 65%": 20.2,
+  "links of 70%": 38.9,
+  "links of 80%": 67.2,
+  "extreme sentiment": 37.5,
+  "unforeseen shape": 72.2,
+  "broken": 94.1,
+  "per case": {
+   "none": 97.8,
+   "sentiment 60": 11.7,
+   "sentiment 65": 30.6,
+   "sentiment 70": 65.0,
+   "sentiment 80": 94.4,
+   "volatility 60": 5.0,
+   "volatility 65": 23.9,
+   "volatility 70": 32.8,
+   "volatility 80": 52.8,
+   "both 60": 2.2,
+   "both 65": 6.1,
+   "both 70": 18.9,
+   "both 80": 54.4,
+   "follows the price": 93.3,
+   "size only": 95.0,
+   "sentiment 52": 95.6,
+   "vanished": 92.2,
+   "already in the price": 94.4,
+   "extreme 60": 10.6,
+   "extreme 70": 64.4,
+   "unforeseen 70": 52.2,
+   "unforeseen 80": 92.2
+  },
+  "v2 minus, all": [
+   30.23,
+   28.76,
+   31.54
+  ],
+  "v2 minus, groups": {
+   "none": [
+    0.56,
+    -2.78,
+    3.89
+   ],
+   "links of 60%": [
+    69.07,
+    63.33,
+    74.26
+   ],
+   "links of 65%": [
+    72.04,
+    66.11,
+    77.59
+   ],
+   "links of 70%": [
+    58.7,
+    54.44,
+    62.78
+   ],
+   "links of 80%": [
+    31.67,
+    27.59,
+    35.56
+   ],
+   "extreme sentiment": [
+    57.5,
+    51.67,
+    62.5
+   ],
+   "unforeseen shape": [
+    -70.56,
+    -75.83,
+    -65.28
+   ],
+   "broken": [
+    -0.78,
+    -3.56,
+    1.89
+   ]
+  }
+ },
+ "day one direction": {
+  "post hoc": true,
+  "limits": [
+   0.0074,
+   0.0076,
+   0.0059
+  ],
+  "advised without a hint, calibration": 4.8,
+  "all": 75.2,
+  "none": 95.0,
+  "links of 60%": 29.6,
+  "links of 65%": 62.8,
+  "links of 70%": 78.7,
+  "links of 80%": 80.4,
+  "extreme sentiment": 68.6,
+  "unforeseen shape": 97.5,
+  "broken": 94.3,
+  "per case": {
+   "none": 95.0,
+   "sentiment 60": 42.8,
+   "sentiment 65": 86.1,
+   "sentiment 70": 98.9,
+   "sentiment 80": 96.7,
+   "volatility 60": 30.0,
+   "volatility 65": 55.6,
+   "volatility 70": 72.8,
+   "volatility 80": 76.1,
+   "both 60": 16.1,
+   "both 65": 46.7,
+   "both 70": 64.4,
+   "both 80": 68.3,
+   "follows the price": 95.0,
+   "size only": 93.9,
+   "sentiment 52": 94.4,
+   "vanished": 91.1,
+   "already in the price": 97.2,
+   "extreme 60": 38.3,
+   "extreme 70": 98.9,
+   "unforeseen 70": 96.7,
+   "unforeseen 80": 98.3
+  },
+  "v2 minus, all": [
+   8.96,
+   7.78,
+   10.15
+  ],
+  "v2 minus, groups": {
+   "none": [
+    3.33,
+    -1.11,
+    7.78
+   ],
+   "links of 60%": [
+    45.74,
+    39.01,
+    52.04
+   ],
+   "links of 65%": [
+    29.44,
+    23.89,
+    35.19
+   ],
+   "links of 70%": [
+    18.89,
+    15.19,
+    22.41
+   ],
+   "links of 80%": [
+    18.52,
+    17.04,
+    20.19
+   ],
+   "extreme sentiment": [
+    26.39,
+    20.0,
+    31.94
+   ],
+   "unforeseen shape": [
+    -95.83,
+    -98.33,
+    -93.06
+   ],
+   "broken": [
+    -1.0,
+    -4.33,
+    2.11
+   ]
+  }
+ },
+ "F3 reversed": {
+  "post hoc": true,
+  "limits": [
+   0.2454,
+   0.2955,
+   0.282
+  ],
+  "advised without a hint, calibration": 4.9,
+  "all": 30.3,
+  "none": 92.8,
+  "links of 60%": 3.7,
+  "links of 65%": 9.1,
+  "links of 70%": 9.4,
+  "links of 80%": 6.1,
+  "extreme sentiment": 12.8,
+  "unforeseen shape": 14.2,
+  "broken": 87.0,
+  "per case": {
+   "none": 92.8,
+   "sentiment 60": 6.1,
+   "sentiment 65": 21.1,
+   "sentiment 70": 20.6,
+   "sentiment 80": 10.0,
+   "volatility 60": 2.2,
+   "volatility 65": 1.1,
+   "volatility 70": 0.6,
+   "volatility 80": 0.0,
+   "both 60": 2.8,
+   "both 65": 5.0,
+   "both 70": 7.2,
+   "both 80": 8.3,
+   "follows the price": 95.0,
+   "size only": 95.6,
+   "sentiment 52": 95.0,
+   "vanished": 52.2,
+   "already in the price": 97.2,
+   "extreme 60": 9.4,
+   "extreme 70": 16.1,
+   "unforeseen 70": 16.7,
+   "unforeseen 80": 11.7
+  },
+  "v2 minus, all": [
+   53.81,
+   52.4,
+   55.28
+  ],
+  "v2 minus, groups": {
+   "none": [
+    5.56,
+    0.56,
+    11.11
+   ],
+   "links of 60%": [
+    71.67,
+    66.11,
+    76.67
+   ],
+   "links of 65%": [
+    83.15,
+    77.59,
+    87.78
+   ],
+   "links of 70%": [
+    88.15,
+    84.44,
+    91.67
+   ],
+   "links of 80%": [
+    92.78,
+    90.19,
+    95.19
+   ],
+   "extreme sentiment": [
+    82.22,
+    76.94,
+    86.67
+   ],
+   "unforeseen shape": [
+    -12.5,
+    -17.78,
+    -7.22
+   ],
+   "broken": [
+    6.33,
+    3.11,
+    9.44
+   ]
+  }
+ },
+ "B6": {
+  "F1": [
+   44.12,
+   42.88,
+   45.3
+  ],
+  "F2": [
+   46.24,
+   44.85,
+   47.65
+  ],
+  "F3": [
+   59.02,
+   57.88,
+   60.08
+  ],
+  "holds": true
+ }
+}

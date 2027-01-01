@@ -1,0 +1,38 @@
+{
+ "dataset": "SYNTHETIC, two covariates",
+ "split": "six half-years 2022-2024, 731 training days each",
+ "metrics": "share of half-years with exactly the right covariates advised",
+ "notebook": "07_code/notebooks/06_colab_fede.ipynb",
+ "parts": [
+  {
+   "part": "calibrate",
+   "draws": [
+    1001,
+    1201
+   ]
+  },
+  {
+   "part": "evaluate",
+   "draws": [
+    41,
+    71
+   ]
+  }
+ ],
+ "fede": {
+  "max_horizon": 14,
+  "train_ratio": 0.6,
+  "std_floor": 1e-12,
+  "error_floor": 1e-12,
+  "entropy_bins": 16,
+  "ridge_alpha": 1e-06,
+  "lgbm_n_estimators": 50,
+  "lgbm_num_leaves": 7,
+  "lgbm_max_depth": 3,
+  "lgbm_learning_rate": 0.05,
+  "lgbm_min_child_samples": 5,
+  "lgbm_reg_alpha": 0.0,
+  "lgbm_reg_lambda": 0.1,
+  "lgbm_n_jobs": 1
+ }
+}

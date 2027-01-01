@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "RAMBU: data and code"
+message: "Please cite the paper when it is published; until then cite this repository."
+type: software
+authors:
+  - family-names: Gunawan
+    given-names: Alexander Agung Santoso
+    affiliation: Bina Nusantara University
+  - name: Michael
+    affiliation: Bina Nusantara University
+license:
+  - AGPL-3.0-only
+  - CC-BY-4.0
+repository-code: "https://github.com/alexanderkhoe/RAMBU"

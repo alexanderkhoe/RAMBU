@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-037",
+ "run_id": "EXP-037-R006",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "seven-models",
+ "seed": 1,
+ "status": "COMPLETED",
+ "started_at": "2026-12-31T16:35:22+07:00",
+ "completed_at": "2026-12-31T16:50:59+07:00",
+ "duration_seconds": 937,
+ "config_sha256": "f028f81b64de1f828cb3e2197cc3fbf64be32b463a7cebfb611533c561e3b861",
+ "metrics_sha256": "7494cfa994abc20f76a773243a2375d82fcc26a0f95b7330ec1bf4de9590df9e",
+ "interpretation": "Ten draws together (R002-R006): K5 holds, random forest suitable in 13 of 15 cases; no model beats the random walk at 55%; first wins at 60% for single covariates and 65% for the product. Settings from EXP-034.",
+ "config": "configs/rambu_two_forecast_5_SYNTHETIC.json",
+ "script": "experiments/rambu_two.py",
+ "python": "3.12.10",
+ "used_for": "limits of strength (learning)"
+}

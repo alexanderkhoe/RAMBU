@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-037",
+ "run_id": "EXP-037-R003",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "seven-models",
+ "seed": 1,
+ "status": "COMPLETED",
+ "started_at": "2026-12-31T15:51:53+07:00",
+ "completed_at": "2026-12-31T16:13:12+07:00",
+ "duration_seconds": 1279,
+ "config_sha256": "53174a9f8d2707827c37bf054729140040b9b2e8f379d0d6b3629ec176d5afad",
+ "metrics_sha256": "d653ad5db0266b8aa098bd1ada4a51aa834b432dbdbeadb9f0481d801b62f464",
+ "interpretation": "",
+ "config": "configs/rambu_two_forecast_2_SYNTHETIC.json",
+ "script": "experiments/rambu_two.py",
+ "python": "3.12.10",
+ "used_for": "limits of strength (learning)"
+}

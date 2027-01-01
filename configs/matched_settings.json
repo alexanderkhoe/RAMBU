@@ -1,0 +1,113 @@
+{
+ "source_run": "EXP-022-R025",
+ "rule": "lowest validation MAE, first on ties; TiRex-2 keeps the context of the main study",
+ "ridge": {
+  "linear": {
+   "window": 7,
+   "penalty": 100
+  },
+  "curved": {
+   "window": 7,
+   "penalty": 1000
+  },
+  "pair": {
+   "window": 14,
+   "penalty": 1000
+  }
+ },
+ "xgb": {
+  "linear": {
+   "window": 7,
+   "lr": 0.1,
+   "depth": 3,
+   "trees": 50,
+   "child": 1
+  },
+  "curved": {
+   "window": 14,
+   "lr": 0.01,
+   "depth": 3,
+   "trees": 150,
+   "child": 1
+  },
+  "pair": {
+   "window": 14,
+   "lr": 0.03,
+   "depth": 5,
+   "trees": 50,
+   "child": 10
+  }
+ },
+ "tide": {
+  "linear": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "curved": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "epochs": 10
+  },
+  "pair": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.3,
+   "lr": 0.003,
+   "epochs": 10
+  }
+ },
+ "lstm": {
+  "linear": {
+   "window": 14,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "epochs": 30
+  },
+  "curved": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.1,
+   "lr": 0.001,
+   "epochs": 30
+  },
+  "pair": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.3,
+   "lr": 0.003,
+   "epochs": 10
+  }
+ },
+ "nbeats": {
+  "linear": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "curved": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "pair": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  }
+ },
+ "tirex": {
+  "context": 256
+ }
+}

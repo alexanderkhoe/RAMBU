@@ -1,0 +1,932 @@
+{
+ "label": "Bitcoin, described only; planted directions are SYNTHETIC",
+ "limit of p": 0.01,
+ "advice": {
+  "2022-01-01": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.42707620316725814,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.12178324233317901,
+     "strength": 0.004817419717834609,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.5193403915808696,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.08530152126977097,
+     "strength": 0.012282586294827202,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.5767089896795429,
+     "strength": 0.0,
+     "why": "no hint"
+    }
+   }
+  },
+  "2022-07-01": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.3448042430061238,
+     "strength": 0.0008464114152429486,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.4401686517100989,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.13691331284594874,
+     "strength": 0.009447928905889663,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.7522831126767515,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.10892059070541137,
+     "strength": 0.007542590951742707,
+     "why": "no hint"
+    }
+   }
+  },
+  "2023-01-01": {
+   "advised": [
+    "lvol",
+    "sent"
+   ],
+   "strength": 0.017703731530845018,
+   "report": {
+    "sent yesterday": {
+     "p": 0.7023465038517428,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.7555831502032179,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.250234138891477,
+     "strength": 0.0054282636733545,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.836559932357659,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.00943143715443723,
+     "strength": 0.017703731530845018,
+     "why": "holds",
+     "since": null
+    }
+   }
+  },
+  "2023-07-01": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.9520161378585771,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.30937742414740754,
+     "strength": 0.0012866831930542274,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.9129827270131161,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.3032987991011654,
+     "strength": 0.004002540801480079,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.10106056185523214,
+     "strength": 0.00788526949365231,
+     "why": "no hint"
+    }
+   }
+  },
+  "2024-01-01": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.7086904594676381,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.8277867237893932,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.5869229788973025,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.6466559029310621,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.5789427035332437,
+     "strength": 0.0,
+     "why": "no hint"
+    }
+   }
+  },
+  "2024-07-01": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.1338382243544789,
+     "strength": 0.0044748458440473735,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.9749874054969235,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.09849019405173216,
+     "strength": 0.011443913182933564,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.3803916659680532,
+     "strength": 0.0021894211134789107,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.6612547332817011,
+     "strength": 0.0,
+     "why": "no hint"
+    }
+   }
+  },
+  "after 2024": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.09232787035304939,
+     "strength": 0.005808957631863267,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.9998447824905018,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.05166549024159327,
+     "strength": 0.015083800860022,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.6820314667205769,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.3587085455227882,
+     "strength": 0.0014750250555228533,
+     "why": "no hint"
+    }
+   }
+  },
+  "2020-2024": {
+   "advised": [],
+   "strength": 0.0,
+   "report": {
+    "sent yesterday": {
+     "p": 0.4085499015722842,
+     "strength": 1.5185455834267926e-05,
+     "why": "no hint"
+    },
+    "lvol yesterday": {
+     "p": 0.416134070327988,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "sent days before": {
+     "p": 0.5089888029756724,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "lvol days before": {
+     "p": 0.8081337798205798,
+     "strength": 0.0,
+     "why": "no hint"
+    },
+    "both yesterday": {
+     "p": 0.20180993372376163,
+     "strength": 0.001715853676203469,
+     "why": "no hint"
+    }
+   }
+  }
+ },
+ "planted_SYNTHETIC": [
+  {
+   "window": "2022-01-01",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 2.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 9.5,
+   "the other advised": 4.5
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 25.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 73.0,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 94.5,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 99.5,
+   "the other advised": 0.5
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 1.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 3.0,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 18.5,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 49.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 80.5,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2022-01-01",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 100.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 1.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 7.0,
+   "the other advised": 4.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 30.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 67.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 93.5,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 99.5,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 4.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 6.5,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 21.5,
+   "the other advised": 4.5
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 48.5,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 84.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2022-07-01",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 99.5,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 2.5,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 4.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 28.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 70.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 94.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 98.5,
+   "the other advised": 5.5
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 2.0,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 6.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 22.0,
+   "the other advised": 6.0
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 62.0,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 90.0,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2023-01-01",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 100.0,
+   "the other advised": 4.5
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 2.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 6.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 33.0,
+   "the other advised": 4.0
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 70.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 93.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 99.0,
+   "the other advised": 0.0
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 2.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 6.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 20.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 58.5,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 86.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2023-07-01",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 99.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 1.5,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 8.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 23.0,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 72.5,
+   "the other advised": 4.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 95.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 98.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 1.0,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 5.5,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 19.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 44.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 81.0,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2024-01-01",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 99.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 2.5,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 6.0,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 29.0,
+   "the other advised": 4.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 70.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 90.5,
+   "the other advised": 0.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 99.0,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 3.5,
+   "the other advised": 4.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 5.5,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 24.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 55.0,
+   "the other advised": 1.0
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 82.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2024-07-01",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 100.0,
+   "the other advised": 4.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 1.0,
+   "the other advised": 2.5
+  },
+  {
+   "window": "after 2024",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 4.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 23.5,
+   "the other advised": 1.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 71.5,
+   "the other advised": 3.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 94.0,
+   "the other advised": 1.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 99.5,
+   "the other advised": 4.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 3.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 5.0,
+   "the other advised": 2.5
+  },
+  {
+   "window": "after 2024",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 20.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 53.0,
+   "the other advised": 1.5
+  },
+  {
+   "window": "after 2024",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 86.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "after 2024",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 100.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "sent",
+   "share": 0.5,
+   "found": 3.0,
+   "the other advised": 1.5
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "sent",
+   "share": 0.525,
+   "found": 20.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "sent",
+   "share": 0.55,
+   "found": 76.5,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "sent",
+   "share": 0.575,
+   "found": 99.5,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "sent",
+   "share": 0.6,
+   "found": 99.0,
+   "the other advised": 0.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "sent",
+   "share": 0.65,
+   "found": 100.0,
+   "the other advised": 2.5
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "lvol",
+   "share": 0.5,
+   "found": 4.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "lvol",
+   "share": 0.525,
+   "found": 12.0,
+   "the other advised": 2.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "lvol",
+   "share": 0.55,
+   "found": 62.0,
+   "the other advised": 3.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "lvol",
+   "share": 0.575,
+   "found": 95.5,
+   "the other advised": 3.5
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "lvol",
+   "share": 0.6,
+   "found": 99.5,
+   "the other advised": 4.0
+  },
+  {
+   "window": "2020-2024",
+   "covariate": "lvol",
+   "share": 0.65,
+   "found": 100.0,
+   "the other advised": 2.0
+  }
+ ]
+}

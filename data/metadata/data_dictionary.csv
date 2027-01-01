@@ -1,0 +1,18 @@
+file,column,type,unit,meaning
+data/real/bitcoin_daily.csv,date,date,UTC day,Calendar day
+data/real/bitcoin_daily.csv,close,number,US dollar,Closing price
+data/real/bitcoin_daily.csv,log_return,number,natural log,Logarithm of close divided by the close of the day before
+data/real/bitcoin_daily.csv,volatility_30d,number,natural log,Sample standard deviation of the last 30 daily returns including this day; empty before 2020. RAMBU receives its logarithm
+data/real/bitcoin_daily.csv,sentiment,number,-1 to 1,Mean FinBERT score of the distinct cleaned tweets of this day; empty before 2020
+data/synthetic/SYNTHETIC_*.npz,case,text,,Name of the case; see cases.csv
+data/synthetic/SYNTHETIC_*.npz,draw,integer,,Number of the draw; part of the random seed
+"data/synthetic/SYNTHETIC_testing, ablation, comparison, no_hint.npz",direction_bits,packed bits,1 = rise,"Made direction of every day, first bit 1 December 2017 (numpy.packbits)"
+"data/synthetic/SYNTHETIC_testing, ablation, comparison, no_hint.npz",sentiment,number,-1 to 1,Made sentiment from 1 January 2020 on
+data/synthetic/SYNTHETIC_delayed_hints.npz,ret,number,no unit,Made daily return; 731 days
+data/synthetic/SYNTHETIC_delayed_hints.npz,sentiment,number,no unit,Made sentiment
+data/synthetic/SYNTHETIC_delayed_hints.npz,log_volatility,number,no unit,Made second covariate that changes slowly
+data/synthetic/SYNTHETIC_example_draw_271.csv.gz,direction_told_by_hint,integer,"-1, 0, 1","Direction the hint tells for this day; 0 when it tells nothing. Known to us, not to RAMBU"
+data/synthetic/cases.csv,hint_right_on_share_of_days,number,share,How often the hint is right; 0.5 is chance
+runs/*/rows.json.gz,case; draw; half,,,Case; draw; half-year of the test from 0 (first half of 2022) to 5
+runs/*/rows.json.gz,walk; error,number,sum of absolute log returns,Absolute error of the random walk and of each model in that half-year
+runs/EXP-008 009 012/predictions.npz,model_inputs,number,log return,"Forecast for each test day; P price only, S with sentiment, V with volatility"

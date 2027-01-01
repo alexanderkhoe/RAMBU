@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-008",
+ "run_id": "EXP-008-R002",
+ "kind": "confirmatory",
+ "synthetic": false,
+ "model": "tide",
+ "seed": 123,
+ "status": "COMPLETED",
+ "started_at": "2026-12-29T23:07:21+07:00",
+ "completed_at": "2026-12-29T23:08:47+07:00",
+ "duration_seconds": 86,
+ "config_sha256": "d217b7021927930ce1e705c4cf7137eafd81ed6423e92c9ca6306231f98ccdf0",
+ "metrics_sha256": "f67a9fa2a3d496277b497184a2891f44a0433284768667fcd4d1f56fd830d291",
+ "interpretation": "TiDE is worse than the random walk; sentiment increases its error. See 09_results/confirmatory_report.md.",
+ "config": "configs/test_tide.json",
+ "script": "experiments/run_test.py",
+ "python": "3.12.10",
+ "used_for": "Table 1: models on Bitcoin"
+}

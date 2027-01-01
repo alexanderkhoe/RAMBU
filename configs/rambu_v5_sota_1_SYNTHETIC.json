@@ -1,0 +1,1 @@
+{"what": "v5", "workers": 5, "parts": [{"part": "calibrate", "draws": [1001, 1201]}, {"part": "evaluate", "draws": [41, 71]}], "dataset": "SYNTHETIC two covariates", "split": "half-years 2022-2024", "metrics": "share exactly right"}

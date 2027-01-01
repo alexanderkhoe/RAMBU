@@ -1,0 +1,315 @@
+{
+ "label": "SYNTHETIC, exploratory; 30 draws, mean and standard deviation; difference corrected for 8",
+ "rows": [
+  {
+   "method": "RAMBU v5",
+   "version": "this work",
+   "note": "",
+   "id": "v5",
+   "all": [
+    93.3,
+    2.7
+   ],
+   "weak": [
+    78.0,
+    14.6
+   ],
+   "extreme": [
+    95.6,
+    8.4
+   ],
+   "unforeseen": [
+    96.9,
+    5.1
+   ],
+   "vanished": [
+    88.9,
+    14.1
+   ],
+   "both": [
+    92.2,
+    6.3
+   ]
+  },
+  {
+   "method": "Linear test after Granger's definition",
+   "version": "as published",
+   "note": "[1]",
+   "id": "granger",
+   "all": [
+    59.5,
+    2.9
+   ],
+   "weak": [
+    62.0,
+    6.0
+   ],
+   "extreme": [
+    5.3,
+    8.3
+   ],
+   "unforeseen": [
+    2.8,
+    5.5
+   ],
+   "vanished": [
+    51.7,
+    8.0
+   ],
+   "both": [
+    1.8,
+    3.0
+   ],
+   "v5 minus": [
+    33.79,
+    31.89,
+    35.98
+   ]
+  },
+  {
+   "method": "Linear test after Granger's definition",
+   "version": "adapted",
+   "note": "product of the two covariates added",
+   "id": "granger_product",
+   "all": [
+    76.0,
+    2.4
+   ],
+   "weak": [
+    88.9,
+    8.5
+   ],
+   "extreme": [
+    4.2,
+    7.2
+   ],
+   "unforeseen": [
+    1.7,
+    4.0
+   ],
+   "vanished": [
+    51.1,
+    6.1
+   ],
+   "both": [
+    96.4,
+    4.3
+   ],
+   "v5 minus": [
+    17.25,
+    15.59,
+    19.14
+   ]
+  },
+  {
+   "method": "Nonlinear Granger test",
+   "version": "as published",
+   "note": "[2]",
+   "id": "P1",
+   "all": [
+    51.5,
+    4.0
+   ],
+   "weak": [
+    12.0,
+    10.6
+   ],
+   "extreme": [
+    30.0,
+    16.8
+   ],
+   "unforeseen": [
+    13.9,
+    11.6
+   ],
+   "vanished": [
+    66.1,
+    12.7
+   ],
+   "both": [
+    0.1,
+    0.8
+   ],
+   "v5 minus": [
+    41.79,
+    39.22,
+    44.39
+   ]
+  },
+  {
+   "method": "Nonlinear Granger test",
+   "version": "adapted",
+   "note": "direction and ranks, additive form, both covariates asked together",
+   "id": "P3",
+   "all": [
+    85.8,
+    3.4
+   ],
+   "weak": [
+    82.0,
+    12.5
+   ],
+   "extreme": [
+    89.2,
+    13.5
+   ],
+   "unforeseen": [
+    31.7,
+    19.0
+   ],
+   "vanished": [
+    55.6,
+    10.1
+   ],
+   "both": [
+    93.2,
+    5.7
+   ],
+   "v5 minus": [
+    7.45,
+    5.58,
+    9.34
+   ]
+  },
+  {
+   "method": "MAPS",
+   "version": "as published",
+   "note": "[3]",
+   "id": "M1",
+   "all": [
+    50.5,
+    3.5
+   ],
+   "weak": [
+    13.1,
+    10.2
+   ],
+   "extreme": [
+    16.1,
+    13.3
+   ],
+   "unforeseen": [
+    3.9,
+    5.2
+   ],
+   "vanished": [
+    75.0,
+    12.9
+   ],
+   "both": [
+    21.5,
+    6.8
+   ],
+   "v5 minus": [
+    42.78,
+    40.83,
+    44.82
+   ]
+  },
+  {
+   "method": "MAPS",
+   "version": "adapted",
+   "note": "ranks, one past day",
+   "id": "M2",
+   "all": [
+    85.5,
+    2.7
+   ],
+   "weak": [
+    56.7,
+    14.9
+   ],
+   "extreme": [
+    78.9,
+    14.6
+   ],
+   "unforeseen": [
+    95.0,
+    8.1
+   ],
+   "vanished": [
+    58.9,
+    10.5
+   ],
+   "both": [
+    80.4,
+    9.4
+   ],
+   "v5 minus": [
+    7.75,
+    5.86,
+    9.57
+   ]
+  },
+  {
+   "method": "FEDE",
+   "version": "as published",
+   "note": "[4]",
+   "id": "F1",
+   "all": [
+    40.0,
+    2.3
+   ],
+   "weak": [
+    2.8,
+    3.5
+   ],
+   "extreme": [
+    15.0,
+    9.4
+   ],
+   "unforeseen": [
+    46.7,
+    10.2
+   ],
+   "vanished": [
+    85.6,
+    14.3
+   ],
+   "both": [
+    10.0,
+    4.5
+   ],
+   "v5 minus": [
+    53.28,
+    51.62,
+    54.9
+   ]
+  },
+  {
+   "method": "FEDE",
+   "version": "adapted",
+   "note": "direction, fall of the error one day ahead instead of its entropy measure",
+   "id": "day one direction",
+   "all": [
+    75.2,
+    2.2
+   ],
+   "weak": [
+    29.6,
+    12.2
+   ],
+   "extreme": [
+    68.6,
+    13.6
+   ],
+   "unforeseen": [
+    97.5,
+    3.9
+   ],
+   "vanished": [
+    91.1,
+    12.9
+   ],
+   "both": [
+    48.9,
+    8.0
+   ],
+   "v5 minus": [
+    18.13,
+    16.67,
+    19.65
+   ]
+  }
+ ]
+}

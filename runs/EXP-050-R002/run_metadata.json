@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-050",
+ "run_id": "EXP-050-R002",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v5 and known tests",
+ "seed": 4600,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T04:05:18+07:00",
+ "completed_at": "2027-01-01T04:19:14+07:00",
+ "duration_seconds": 836,
+ "config_sha256": "05eb5d6aa9e43c6688d01ac635c52a72cb1b6c37161a31184bb6a16748c91d0f",
+ "metrics_sha256": "01cb030a9d8b9af20046b3bb0257fea8f93996a01abc21a2242335563527a4ed",
+ "interpretation": "No drift within the run, but all methods about three times slower than EXP-046-R006 for an unknown reason; report ratios, not milliseconds.",
+ "config": "configs/rambu_v5_sota_2_SYNTHETIC.json",
+ "script": "experiments/rambu_sota.py",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}

@@ -1,0 +1,32 @@
+{
+ "source_runs": [
+  "EXP-012-R001"
+ ],
+ "rule": "lowest validation MAE, first on ties",
+ "rf": {
+  "P": {
+   "window": 14,
+   "depth": 6,
+   "leaf": 20,
+   "share": 0.3
+  },
+  "PS": {
+   "window": 7,
+   "depth": 3,
+   "leaf": 5,
+   "share": 0.1
+  },
+  "PV": {
+   "window": 14,
+   "depth": 6,
+   "leaf": 20,
+   "share": 0.3
+  },
+  "PSV": {
+   "window": 14,
+   "depth": 6,
+   "leaf": 20,
+   "share": 0.3
+  }
+ }
+}

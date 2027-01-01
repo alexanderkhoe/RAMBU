@@ -1,0 +1,1 @@
+{"what": "tests", "workers": 5, "parts": [{"part": "evaluate", "draws": [41, 51]}], "dataset": "SYNTHETIC two covariates", "split": "half-years 2022-2024", "metrics": "share exactly right"}

@@ -1,0 +1,6 @@
+{
+ "models": [
+  "rf"
+ ],
+ "settings": "protocol_e_settings_rf.json"
+}

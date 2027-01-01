@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-009",
+ "run_id": "EXP-009-R003",
+ "kind": "exploratory",
+ "synthetic": false,
+ "model": "phase3",
+ "seed": 456,
+ "status": "COMPLETED",
+ "started_at": "2026-12-29T23:15:04+07:00",
+ "completed_at": "2026-12-29T23:17:09+07:00",
+ "duration_seconds": 125,
+ "config_sha256": "f3721936503672061b5b39609924662b0c70b553b1b59e62e2decff2c7515b46",
+ "metrics_sha256": "81b429b7b57dc477928745748966cefebf8bb9f25f26890eb18926ecad51a59d",
+ "interpretation": "Exploratory. No secondary model beats the random walk.",
+ "config": "configs/test_phase3.json",
+ "script": "experiments/run_test.py",
+ "python": "3.12.10",
+ "used_for": "Table 1: models on Bitcoin"
+}

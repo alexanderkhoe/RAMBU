@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-012",
+ "run_id": "EXP-012-R002",
+ "kind": "exploratory",
+ "synthetic": false,
+ "model": "rf",
+ "seed": 42,
+ "status": "COMPLETED",
+ "started_at": "2026-12-30T11:33:42+07:00",
+ "completed_at": "2026-12-30T11:35:29+07:00",
+ "duration_seconds": 107,
+ "config_sha256": "45912af49c190f93772560a4cc4a65d712d9d7da44f508e68d79132b8a25fb97",
+ "metrics_sha256": "c60f578b06607e9fa63b190708b1a3639007099dda3680485ac86a572b1c6ae0",
+ "interpretation": "Random forest does not beat the random walk with any input (all five seeds, R002 to R006).",
+ "config": "configs/test_rf.json",
+ "script": "experiments/run_test.py",
+ "python": "3.12.10",
+ "used_for": "Table 1: models on Bitcoin"
+}

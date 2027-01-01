@@ -1,0 +1,19 @@
+{
+ "dataset": "SYNTHETIC, two covariates (two_covariates.py)",
+ "split": "six half-years 2022-2024, 731 training days each",
+ "metrics": "absolute error against the random walk",
+ "draws": [
+  335,
+  336
+ ],
+ "models": [
+  "rf",
+  "linear",
+  "xgb",
+  "tide",
+  "lstm",
+  "nbeats",
+  "tft"
+ ],
+ "workers": 2
+}

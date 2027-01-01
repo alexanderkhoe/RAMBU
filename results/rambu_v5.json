@@ -1,0 +1,1220 @@
+{
+ "label": "SYNTHETIC, exploratory; 60 new draws, mean and standard deviation",
+ "calibrated": {
+  "evaluate": {
+   "table": {
+    "v4": {
+     "limit": 1.197,
+     "all": [
+      88.2,
+      2.7
+     ],
+     "known": [
+      93.0,
+      3.1
+     ],
+     "new shapes": [
+      74.2,
+      6.4
+     ],
+     "vanished": [
+      93.9,
+      10.6
+     ],
+     "none": [
+      93.3,
+      12.0
+     ],
+     "links of 60%": [
+      86.1,
+      9.5
+     ],
+     "links of 65%": [
+      92.5,
+      7.6
+     ],
+     "links of 70%": [
+      94.4,
+      6.6
+     ],
+     "links of 80%": [
+      96.9,
+      4.5
+     ],
+     "extreme sentiment": [
+      94.7,
+      5.9
+     ],
+     "unforeseen shape": [
+      96.0,
+      6.6
+     ],
+     "broken": [
+      93.6,
+      5.6
+     ],
+     "two islands": [
+      89.0,
+      12.4
+     ],
+     "skewed wave": [
+      88.2,
+      13.3
+     ],
+     "local": [
+      46.8,
+      12.4
+     ],
+     "extreme with volatility": [
+      72.9,
+      13.9
+     ],
+     "per case": {
+      "none": [
+       93.3,
+       12.0
+      ],
+      "sentiment 60": [
+       94.2,
+       15.6
+      ],
+      "sentiment 65": [
+       93.9,
+       12.3
+      ],
+      "sentiment 70": [
+       91.7,
+       14.6
+      ],
+      "sentiment 80": [
+       96.7,
+       8.0
+      ],
+      "volatility 60": [
+       75.3,
+       22.0
+      ],
+      "volatility 65": [
+       90.6,
+       16.1
+      ],
+      "volatility 70": [
+       94.4,
+       9.0
+      ],
+      "volatility 80": [
+       94.2,
+       9.6
+      ],
+      "both 60": [
+       88.9,
+       14.9
+      ],
+      "both 65": [
+       93.1,
+       11.6
+      ],
+      "both 70": [
+       96.9,
+       7.2
+      ],
+      "both 80": [
+       99.7,
+       2.2
+      ],
+      "follows the price": [
+       93.6,
+       11.9
+      ],
+      "size only": [
+       95.6,
+       9.6
+      ],
+      "sentiment 52": [
+       89.2,
+       16.5
+      ],
+      "vanished": [
+       93.9,
+       10.6
+      ],
+      "already in the price": [
+       95.8,
+       10.0
+      ],
+      "extreme 60": [
+       93.6,
+       10.2
+      ],
+      "extreme 70": [
+       95.8,
+       8.5
+      ],
+      "unforeseen 70": [
+       93.6,
+       12.7
+      ],
+      "unforeseen 80": [
+       98.3,
+       5.9
+      ],
+      "two islands 60": [
+       82.2,
+       22.1
+      ],
+      "two islands 70": [
+       95.8,
+       9.0
+      ],
+      "skewed wave 60": [
+       80.3,
+       23.7
+      ],
+      "skewed wave 70": [
+       96.1,
+       10.8
+      ],
+      "local 60": [
+       13.1,
+       17.9
+      ],
+      "local 70": [
+       80.6,
+       22.8
+      ],
+      "extreme with volatility 60": [
+       56.4,
+       25.9
+      ],
+      "extreme with volatility 70": [
+       89.4,
+       11.0
+      ]
+     }
+    },
+    "v5": {
+     "limit": 1.197,
+     "all": [
+      89.4,
+      2.3
+     ],
+     "known": [
+      92.6,
+      2.8
+     ],
+     "new shapes": [
+      79.2,
+      6.8
+     ],
+     "vanished": [
+      90.3,
+      14.5
+     ],
+     "none": [
+      93.9,
+      11.0
+     ],
+     "links of 60%": [
+      78.8,
+      11.4
+     ],
+     "links of 65%": [
+      94.4,
+      6.2
+     ],
+     "links of 70%": [
+      97.6,
+      3.7
+     ],
+     "links of 80%": [
+      97.5,
+      4.1
+     ],
+     "extreme sentiment": [
+      92.9,
+      8.2
+     ],
+     "unforeseen shape": [
+      97.8,
+      4.8
+     ],
+     "broken": [
+      93.6,
+      5.8
+     ],
+     "two islands": [
+      94.0,
+      9.5
+     ],
+     "skewed wave": [
+      91.4,
+      11.0
+     ],
+     "local": [
+      49.7,
+      15.4
+     ],
+     "extreme with volatility": [
+      81.8,
+      13.0
+     ],
+     "per case": {
+      "none": [
+       93.9,
+       11.0
+      ],
+      "sentiment 60": [
+       93.6,
+       12.3
+      ],
+      "sentiment 65": [
+       96.7,
+       8.0
+      ],
+      "sentiment 70": [
+       96.1,
+       8.3
+      ],
+      "sentiment 80": [
+       96.1,
+       7.7
+      ],
+      "volatility 60": [
+       67.8,
+       24.5
+      ],
+      "volatility 65": [
+       91.1,
+       12.5
+      ],
+      "volatility 70": [
+       97.5,
+       6.7
+      ],
+      "volatility 80": [
+       96.4,
+       8.7
+      ],
+      "both 60": [
+       75.0,
+       19.8
+      ],
+      "both 65": [
+       95.3,
+       9.3
+      ],
+      "both 70": [
+       99.2,
+       3.7
+      ],
+      "both 80": [
+       100.0,
+       0.0
+      ],
+      "follows the price": [
+       96.1,
+       8.3
+      ],
+      "size only": [
+       93.6,
+       12.3
+      ],
+      "sentiment 52": [
+       91.9,
+       12.8
+      ],
+      "vanished": [
+       90.3,
+       14.5
+      ],
+      "already in the price": [
+       96.1,
+       7.1
+      ],
+      "extreme 60": [
+       90.3,
+       14.8
+      ],
+      "extreme 70": [
+       95.6,
+       9.1
+      ],
+      "unforeseen 70": [
+       97.2,
+       6.3
+      ],
+      "unforeseen 80": [
+       98.3,
+       6.7
+      ],
+      "two islands 60": [
+       92.2,
+       14.5
+      ],
+      "two islands 70": [
+       95.8,
+       10.0
+      ],
+      "skewed wave 60": [
+       88.9,
+       20.3
+      ],
+      "skewed wave 70": [
+       93.9,
+       11.0
+      ],
+      "local 60": [
+       18.3,
+       20.7
+      ],
+      "local 70": [
+       81.1,
+       21.4
+      ],
+      "extreme with volatility 60": [
+       65.0,
+       24.1
+      ],
+      "extreme with volatility 70": [
+       98.6,
+       5.6
+      ]
+     }
+    }
+   },
+   "v5 minus v4": {
+    "all": [
+     1.19,
+     0.5,
+     1.87
+    ],
+    "known": [
+     -0.39,
+     -1.13,
+     0.37
+    ],
+    "new shapes": [
+     5.0,
+     3.51,
+     6.46
+    ],
+    "vanished": [
+     -3.61,
+     -6.94,
+     -0.0
+    ],
+    "none": [
+     0.56,
+     -2.78,
+     3.89
+    ],
+    "links of 60%": [
+     -7.31,
+     -9.63,
+     -5.09
+    ],
+    "links of 65%": [
+     1.85,
+     0.19,
+     3.61
+    ],
+    "links of 70%": [
+     3.24,
+     1.76,
+     4.81
+    ],
+    "links of 80%": [
+     0.65,
+     -0.74,
+     2.04
+    ],
+    "extreme sentiment": [
+     -1.81,
+     -4.03,
+     0.28
+    ],
+    "unforeseen shape": [
+     1.81,
+     -0.42,
+     4.03
+    ],
+    "broken": [
+     -0.0,
+     -1.56,
+     1.61
+    ],
+    "two islands": [
+     5.0,
+     2.36,
+     7.78
+    ],
+    "skewed wave": [
+     3.19,
+     0.56,
+     5.97
+    ],
+    "local": [
+     2.92,
+     -0.69,
+     6.53
+    ],
+    "extreme with volatility": [
+     8.89,
+     5.97,
+     12.08
+    ]
+   }
+  },
+  "linked": {
+   "table": {
+    "v4": {
+     "limit": 1.197,
+     "linked": [
+      90.6,
+      7.7
+     ],
+     "linked 0.5": [
+      92.2,
+      8.7
+     ],
+     "linked 0.8": [
+      88.9,
+      12.4
+     ],
+     "per case": {
+      "linked 0.5 60": [
+       89.7,
+       15.4
+      ],
+      "linked 0.5 70": [
+       94.7,
+       11.3
+      ],
+      "linked 0.8 60": [
+       83.3,
+       21.7
+      ],
+      "linked 0.8 70": [
+       94.4,
+       10.0
+      ]
+     }
+    },
+    "v5": {
+     "limit": 1.197,
+     "linked": [
+      91.0,
+      6.0
+     ],
+     "linked 0.5": [
+      92.8,
+      8.7
+     ],
+     "linked 0.8": [
+      89.3,
+      10.0
+     ],
+     "per case": {
+      "linked 0.5 60": [
+       89.7,
+       14.7
+      ],
+      "linked 0.5 70": [
+       95.8,
+       11.7
+      ],
+      "linked 0.8 60": [
+       84.2,
+       19.8
+      ],
+      "linked 0.8 70": [
+       94.4,
+       9.0
+      ]
+     }
+    }
+   },
+   "v5 minus v4": {
+    "linked": [
+     0.49,
+     -1.6,
+     2.64
+    ],
+    "linked 0.5": [
+     0.56,
+     -1.81,
+     3.06
+    ],
+    "linked 0.8": [
+     0.42,
+     -2.5,
+     3.47
+    ]
+   }
+  },
+  "late, % right": {
+   "two days back": {
+    "v4": 95.8,
+    "v5": 96.0
+   },
+   "three days back": {
+    "v4": 96.2,
+    "v5": 96.2
+   }
+  }
+ },
+ "usual limits": {
+  "evaluate": {
+   "table": {
+    "v4": {
+     "limit": 1.0,
+     "all": [
+      88.3,
+      2.8
+     ],
+     "known": [
+      93.3,
+      3.1
+     ],
+     "new shapes": [
+      73.5,
+      6.2
+     ],
+     "vanished": [
+      94.2,
+      9.6
+     ],
+     "none": [
+      94.4,
+      10.9
+     ],
+     "links of 60%": [
+      85.3,
+      9.5
+     ],
+     "links of 65%": [
+      92.7,
+      7.3
+     ],
+     "links of 70%": [
+      95.2,
+      6.4
+     ],
+     "links of 80%": [
+      97.2,
+      4.3
+     ],
+     "extreme sentiment": [
+      94.9,
+      6.3
+     ],
+     "unforeseen shape": [
+      96.9,
+      5.7
+     ],
+     "broken": [
+      94.3,
+      5.4
+     ],
+     "two islands": [
+      88.5,
+      12.8
+     ],
+     "skewed wave": [
+      87.9,
+      13.6
+     ],
+     "local": [
+      45.6,
+      12.1
+     ],
+     "extreme with volatility": [
+      72.2,
+      13.4
+     ],
+     "per case": {
+      "none": [
+       94.4,
+       10.9
+      ],
+      "sentiment 60": [
+       95.0,
+       13.8
+      ],
+      "sentiment 65": [
+       94.7,
+       10.4
+      ],
+      "sentiment 70": [
+       93.1,
+       14.2
+      ],
+      "sentiment 80": [
+       97.5,
+       7.4
+      ],
+      "volatility 60": [
+       74.2,
+       22.8
+      ],
+      "volatility 65": [
+       91.1,
+       15.8
+      ],
+      "volatility 70": [
+       95.6,
+       7.4
+      ],
+      "volatility 80": [
+       94.4,
+       9.5
+      ],
+      "both 60": [
+       86.7,
+       14.7
+      ],
+      "both 65": [
+       92.2,
+       12.1
+      ],
+      "both 70": [
+       96.9,
+       7.2
+      ],
+      "both 80": [
+       99.7,
+       2.2
+      ],
+      "follows the price": [
+       93.9,
+       11.9
+      ],
+      "size only": [
+       95.6,
+       9.6
+      ],
+      "sentiment 52": [
+       91.1,
+       15.2
+      ],
+      "vanished": [
+       94.2,
+       9.6
+      ],
+      "already in the price": [
+       96.7,
+       9.6
+      ],
+      "extreme 60": [
+       93.1,
+       11.6
+      ],
+      "extreme 70": [
+       96.7,
+       7.4
+      ],
+      "unforeseen 70": [
+       94.7,
+       11.3
+      ],
+      "unforeseen 80": [
+       99.2,
+       3.7
+      ],
+      "two islands 60": [
+       80.8,
+       23.5
+      ],
+      "two islands 70": [
+       96.1,
+       8.9
+      ],
+      "skewed wave 60": [
+       79.4,
+       24.2
+      ],
+      "skewed wave 70": [
+       96.4,
+       10.7
+      ],
+      "local 60": [
+       11.7,
+       16.9
+      ],
+      "local 70": [
+       79.4,
+       23.4
+      ],
+      "extreme with volatility 60": [
+       55.0,
+       25.0
+      ],
+      "extreme with volatility 70": [
+       89.4,
+       11.0
+      ]
+     }
+    },
+    "v5": {
+     "limit": 1.0,
+     "all": [
+      89.3,
+      2.3
+     ],
+     "known": [
+      92.8,
+      2.6
+     ],
+     "new shapes": [
+      78.6,
+      6.7
+     ],
+     "vanished": [
+      90.6,
+      14.5
+     ],
+     "none": [
+      94.2,
+      10.1
+     ],
+     "links of 60%": [
+      77.7,
+      11.7
+     ],
+     "links of 65%": [
+      94.4,
+      6.4
+     ],
+     "links of 70%": [
+      97.7,
+      3.7
+     ],
+     "links of 80%": [
+      97.8,
+      3.9
+     ],
+     "extreme sentiment": [
+      93.8,
+      7.9
+     ],
+     "unforeseen shape": [
+      98.2,
+      4.4
+     ],
+     "broken": [
+      94.2,
+      5.2
+     ],
+     "two islands": [
+      93.9,
+      9.7
+     ],
+     "skewed wave": [
+      91.8,
+      11.2
+     ],
+     "local": [
+      48.6,
+      15.5
+     ],
+     "extreme with volatility": [
+      80.1,
+      13.3
+     ],
+     "per case": {
+      "none": [
+       94.2,
+       10.1
+      ],
+      "sentiment 60": [
+       93.9,
+       11.9
+      ],
+      "sentiment 65": [
+       97.5,
+       7.4
+      ],
+      "sentiment 70": [
+       96.1,
+       8.3
+      ],
+      "sentiment 80": [
+       96.7,
+       7.4
+      ],
+      "volatility 60": [
+       66.7,
+       24.5
+      ],
+      "volatility 65": [
+       90.6,
+       12.8
+      ],
+      "volatility 70": [
+       97.8,
+       6.5
+      ],
+      "volatility 80": [
+       96.7,
+       8.0
+      ],
+      "both 60": [
+       72.5,
+       21.7
+      ],
+      "both 65": [
+       95.0,
+       9.4
+      ],
+      "both 70": [
+       99.2,
+       3.7
+      ],
+      "both 80": [
+       100.0,
+       0.0
+      ],
+      "follows the price": [
+       96.7,
+       7.4
+      ],
+      "size only": [
+       94.2,
+       11.4
+      ],
+      "sentiment 52": [
+       92.5,
+       12.4
+      ],
+      "vanished": [
+       90.6,
+       14.5
+      ],
+      "already in the price": [
+       96.9,
+       6.5
+      ],
+      "extreme 60": [
+       90.8,
+       14.2
+      ],
+      "extreme 70": [
+       96.7,
+       8.0
+      ],
+      "unforeseen 70": [
+       97.5,
+       6.0
+      ],
+      "unforeseen 80": [
+       98.9,
+       5.2
+      ],
+      "two islands 60": [
+       91.7,
+       14.9
+      ],
+      "two islands 70": [
+       96.1,
+       9.9
+      ],
+      "skewed wave 60": [
+       88.6,
+       20.5
+      ],
+      "skewed wave 70": [
+       95.0,
+       10.8
+      ],
+      "local 60": [
+       17.5,
+       20.9
+      ],
+      "local 70": [
+       79.7,
+       21.9
+      ],
+      "extreme with volatility 60": [
+       61.7,
+       24.6
+      ],
+      "extreme with volatility 70": [
+       98.6,
+       5.6
+      ]
+     }
+    }
+   },
+   "v5 minus v4": {
+    "all": [
+     1.05,
+     0.37,
+     1.7
+    ],
+    "known": [
+     -0.58,
+     -1.29,
+     0.15
+    ],
+    "new shapes": [
+     5.07,
+     3.58,
+     6.53
+    ],
+    "vanished": [
+     -3.61,
+     -6.67,
+     -0.56
+    ],
+    "none": [
+     -0.28,
+     -3.33,
+     2.78
+    ],
+    "links of 60%": [
+     -7.59,
+     -9.81,
+     -5.46
+    ],
+    "links of 65%": [
+     1.67,
+     0.09,
+     3.24
+    ],
+    "links of 70%": [
+     2.5,
+     1.02,
+     4.07
+    ],
+    "links of 80%": [
+     0.56,
+     -0.74,
+     1.85
+    ],
+    "extreme sentiment": [
+     -1.11,
+     -3.19,
+     0.83
+    ],
+    "unforeseen shape": [
+     1.25,
+     -0.69,
+     3.19
+    ],
+    "broken": [
+     -0.11,
+     -1.61,
+     1.44
+    ],
+    "two islands": [
+     5.42,
+     2.78,
+     8.19
+    ],
+    "skewed wave": [
+     3.89,
+     1.11,
+     6.81
+    ],
+    "local": [
+     3.06,
+     -0.56,
+     6.67
+    ],
+    "extreme with volatility": [
+     7.92,
+     5.0,
+     11.11
+    ]
+   }
+  },
+  "linked": {
+   "table": {
+    "v4": {
+     "limit": 1.0,
+     "linked": [
+      90.6,
+      7.9
+     ],
+     "linked 0.5": [
+      92.8,
+      8.7
+     ],
+     "linked 0.8": [
+      88.5,
+      12.6
+     ],
+     "per case": {
+      "linked 0.5 60": [
+       89.4,
+       15.9
+      ],
+      "linked 0.5 70": [
+       96.1,
+       9.9
+      ],
+      "linked 0.8 60": [
+       82.2,
+       22.3
+      ],
+      "linked 0.8 70": [
+       94.7,
+       9.5
+      ]
+     }
+    },
+    "v5": {
+     "limit": 1.0,
+     "linked": [
+      91.0,
+      5.9
+     ],
+     "linked 0.5": [
+      93.1,
+      8.7
+     ],
+     "linked 0.8": [
+      89.0,
+      10.5
+     ],
+     "per case": {
+      "linked 0.5 60": [
+       89.7,
+       14.7
+      ],
+      "linked 0.5 70": [
+       96.4,
+       11.5
+      ],
+      "linked 0.8 60": [
+       82.8,
+       21.3
+      ],
+      "linked 0.8 70": [
+       95.3,
+       8.7
+      ]
+     }
+    }
+   },
+   "v5 minus v4": {
+    "linked": [
+     0.42,
+     -1.67,
+     2.64
+    ],
+    "linked 0.5": [
+     0.28,
+     -2.22,
+     2.92
+    ],
+    "linked 0.8": [
+     0.56,
+     -2.5,
+     3.61
+    ]
+   }
+  },
+  "late, % right": {
+   "two days back": {
+    "v4": 96.5,
+    "v5": 96.2
+   },
+   "three days back": {
+    "v4": 97.5,
+    "v5": 97.0
+   }
+  }
+ },
+ "groups": {
+  "above the limit": {
+   "linear": [
+    2.541,
+    2.224,
+    2.859
+   ],
+   "trees": [
+    3.46,
+    3.246,
+    3.674
+   ],
+   "recurrent and attention": [
+    2.369,
+    1.918,
+    2.82
+   ],
+   "dense": [
+    0.342,
+    -0.912,
+    1.597
+   ]
+  },
+  "without advice": {
+   "linear": [
+    -0.316,
+    -0.439,
+    -0.193
+   ],
+   "trees": [
+    -0.586,
+    -0.694,
+    -0.477
+   ],
+   "recurrent and attention": [
+    -1.032,
+    -1.234,
+    -0.83
+   ],
+   "dense": [
+    -5.848,
+    -6.306,
+    -5.391
+   ]
+  },
+  "advised, below the limit": {
+   "trees": [
+    0.125,
+    -0.496,
+    0.747
+   ],
+   "recurrent and attention": [
+    0.532,
+    0.12,
+    0.944
+   ],
+   "dense": [
+    -2.701,
+    -2.975,
+    -2.428
+   ]
+  },
+  "half-years above": {
+   "linear": 753,
+   "trees": 700,
+   "recurrent and attention": 529,
+   "dense": 105
+  },
+  "half-years without advice": 447,
+  "half-years": 1200
+ },
+ "rules": {
+  "V1": {
+   "v5 minus v4": [
+    1.19,
+    0.5,
+    1.87
+   ],
+   "holds": true
+  },
+  "V2": {
+   "false advice %": {
+    "v4": 3.58,
+    "v5": 3.58
+   },
+   "holds": true
+  },
+  "V3": {
+   "holds": true
+  }
+ }
+}

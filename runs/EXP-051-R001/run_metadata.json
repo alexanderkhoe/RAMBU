@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-051",
+ "run_id": "EXP-051-R001",
+ "kind": "exploratory",
+ "synthetic": false,
+ "model": "RAMBU v5",
+ "seed": 4900,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T03:57:09+07:00",
+ "completed_at": "2027-01-01T03:59:51+07:00",
+ "duration_seconds": 162,
+ "config_sha256": "86e47e6d72350e31084bfa47cbbc5662fd245f42e75e2666220b6b3cc92eb31b",
+ "metrics_sha256": "b9fa707a83f10b9eb459f9b6bd5b3c04679a66ca9397fc323ea0672f38aa3c59",
+ "interpretation": "One of eight windows advises both covariates (p 0.009, limit 0.010); all models with both covariates lost to the random walk in the next half-year. Consistent with chance; not evidence of a link.",
+ "config": "configs/rambu_v5_bitcoin.json",
+ "script": "experiments/rambu_v5_bitcoin.py",
+ "python": "3.12.10",
+ "used_for": "Bitcoin"
+}

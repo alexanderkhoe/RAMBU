@@ -1,0 +1,151 @@
+{
+ "source_runs": [
+  "EXP-007-R006",
+  "EXP-007-R002",
+  "EXP-007-R003",
+  "EXP-007-R004",
+  "EXP-007-R005"
+ ],
+ "rule": "lowest validation MAE, first on ties; TiRex-2: lowest mean over the four feature sets",
+ "tide": {
+  "P": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PS": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PV": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PSV": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  }
+ },
+ "lstm": {
+  "P": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PS": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PV": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PSV": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  }
+ },
+ "nbeats": {
+  "P": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PS": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PV": {
+   "window": 7,
+   "width": 128,
+   "dropout": 0.1,
+   "lr": 0.0003,
+   "epochs": 10
+  },
+  "PSV": {
+   "window": 14,
+   "width": 32,
+   "dropout": 0.0,
+   "lr": 0.0003,
+   "epochs": 10
+  }
+ },
+ "ridge": {
+  "P": {
+   "window": 7,
+   "penalty": 1000
+  },
+  "PS": {
+   "window": 7,
+   "penalty": 1000
+  },
+  "PV": {
+   "window": 7,
+   "penalty": 1000
+  },
+  "PSV": {
+   "window": 7,
+   "penalty": 1000
+  }
+ },
+ "xgb": {
+  "P": {
+   "window": 14,
+   "lr": 0.01,
+   "depth": 2,
+   "trees": 50,
+   "child": 1
+  },
+  "PS": {
+   "window": 14,
+   "lr": 0.03,
+   "depth": 5,
+   "trees": 50,
+   "child": 10
+  },
+  "PV": {
+   "window": 14,
+   "lr": 0.01,
+   "depth": 2,
+   "trees": 50,
+   "child": 1
+  },
+  "PSV": {
+   "window": 30,
+   "lr": 0.03,
+   "depth": 2,
+   "trees": 50,
+   "child": 1
+  }
+ },
+ "tirex": {
+  "context": 256
+ }
+}

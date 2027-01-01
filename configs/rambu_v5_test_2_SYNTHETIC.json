@@ -1,0 +1,12 @@
+{
+ "workers": 5,
+ "draws": {
+  "weak": [
+   271,
+   281
+  ]
+ },
+ "dataset": "SYNTHETIC two covariates",
+ "split": "half-years 2022-2024",
+ "metrics": "share exactly right"
+}

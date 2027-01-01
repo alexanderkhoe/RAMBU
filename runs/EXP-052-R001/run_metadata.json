@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-052",
+ "run_id": "EXP-052-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v5 and 13 ablations",
+ "seed": 331,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T07:31:09+07:00",
+ "completed_at": "2027-01-01T07:37:38+07:00",
+ "duration_seconds": 389,
+ "config_sha256": "3bbd7d3832a6eaee51e0c141c8d3cbc1a4b12c1b08aac8710a7d051e74603e7b",
+ "metrics_sha256": "19ad35f3fc32ffb143e8ce348848b1654dc72ec36f83fa3bc36dbf20b9811f63",
+ "interpretation": "SYNTHETIC. Taking out Granger, entropy, delays or the change test each breaks its own target cases (I1, I2, I3a, I4 hold). Target cases were chosen for each part, so sizes are not gains on ordinary data. Each part costs sensitivity to hints of 60%.",
+ "config": "configs/rambu_v5_ablation_SYNTHETIC.json",
+ "script": "experiments/rambu_v5_ablation.py",
+ "python": "3.12.10",
+ "used_for": "ablation"
+}

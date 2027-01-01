@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-048",
+ "run_id": "EXP-048-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "RAMBU v4 and v5",
+ "seed": 4800,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T01:46:57+07:00",
+ "completed_at": "2027-01-01T01:53:13+07:00",
+ "duration_seconds": 376,
+ "config_sha256": "4ee1c26223d82b9b300d7365e14e7386cecbf317980324b152abf871005ea4c2",
+ "metrics_sha256": "9a9d8775a9c8b46e5b902b9d1c1c28786bebf9ee936951f5daaf5d7ded0ef5be",
+ "interpretation": "V1 and V2 hold: v5 1.2 points above v4 over 30 cases, false advice 3.6%; v5 worse on hints of 60% (-7.3) and vanished hints (-3.6).",
+ "config": "configs/rambu_v5_test_SYNTHETIC.json",
+ "script": "experiments/rambu_v5_test.py",
+ "python": "3.12.10",
+ "used_for": "test of RAMBU"
+}

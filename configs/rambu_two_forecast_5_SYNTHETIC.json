@@ -1,0 +1,17 @@
+{
+ "part": "forecast",
+ "draws": [
+  9,
+  10
+ ],
+ "models": [
+  "rf",
+  "linear",
+  "xgb",
+  "tide",
+  "lstm",
+  "nbeats",
+  "tft"
+ ],
+ "workers": 2
+}

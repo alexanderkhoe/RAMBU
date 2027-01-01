@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-040",
+ "run_id": "EXP-040-R002",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "MAPS M1 M2",
+ "seed": 1,
+ "status": "COMPLETED",
+ "started_at": "2026-12-31T20:56:37+07:00",
+ "completed_at": "2026-12-31T21:20:48+07:00",
+ "duration_seconds": 1451,
+ "config_sha256": "c0280b8792be14b92a9e7ffd07374077d0c8a4da553fa439c49607bb8d17e308",
+ "metrics_sha256": "5ac80e60b8025b764fab9f4c10f9277cd479a5e243b724ef4de2f645c0e7c9d9",
+ "interpretation": "SYNTHETIC. Judged with R001-R004 and EXP-039: B4 fails (v2 84.1 against adapted MAPS 85.5, official settings 50.5), B5 fails (0.66 against 0.79 and 0.83). See plan section 26e.",
+ "config": "configs/rambu_maps_2_SYNTHETIC.json",
+ "script": "experiments/rambu_ablation.py",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}

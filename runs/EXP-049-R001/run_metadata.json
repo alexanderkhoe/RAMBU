@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-049",
+ "run_id": "EXP-049-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "Seven trained models",
+ "seed": 271,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T01:53:14+07:00",
+ "completed_at": "2027-01-01T02:25:14+07:00",
+ "duration_seconds": 1920,
+ "config_sha256": "245d02dc84d7b8796b1e2a7b3f798f7d1429ea3bfd6e109732ed7e769b0f9326",
+ "metrics_sha256": "0f41cd28f98494ca8b4c6f093df6b151831bb1881c8a68a4b067ac1b0cf5e71f",
+ "interpretation": "V3 holds over the five runs: linear, trees, recurrent and attention beat the random walk above their strength limits; no group does without advice; dense not shown.",
+ "config": "configs/v5_forecasts_1_SYNTHETIC.json",
+ "script": "experiments/strength_test.py",
+ "python": "3.12.10",
+ "used_for": "test of RAMBU"
+}

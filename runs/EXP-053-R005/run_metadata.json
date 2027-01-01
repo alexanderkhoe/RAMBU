@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-053",
+ "run_id": "EXP-053-R005",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "Seven trained models",
+ "seed": 339,
+ "status": "COMPLETED",
+ "started_at": "2027-01-01T09:12:57+07:00",
+ "completed_at": "2027-01-01T09:32:36+07:00",
+ "duration_seconds": 1179,
+ "config_sha256": "9ee542237c72bab4514ef302b54910fcb4eaae2aa526926023f956d262697dce",
+ "metrics_sha256": "ebf7e156319b83eb36957843f9cb031e8ba00b7c98bae2a3d471168941e67361",
+ "interpretation": "SYNTHETIC. Part of ten draws for I3b: using a group only above its strength limit gains 0.44 points on average, from the dense models only; recurrent and attention lose 0.05.",
+ "config": "configs/v5_ablation_forecasts_5_SYNTHETIC.json",
+ "script": "experiments/strength_test.py",
+ "python": "3.12.10",
+ "used_for": "ablation"
+}

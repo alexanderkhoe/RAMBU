@@ -1,0 +1,2324 @@
+{
+ "label": "SYNTHETIC, exploratory; 60 new draws, 400 new series; mean and standard deviation, differences with 95% intervals",
+ "false advice at the usual level, %": {
+  "v5": 4.5,
+  "without Granger": 4.08,
+  "without entropy": 3.33,
+  "without delays": 5.0,
+  "without change test": 4.75,
+  "Granger only": 4.0,
+  "plus entropy": 5.42,
+  "past of the price stays": 4.08,
+  "settled stays": 4.5,
+  "level only": 3.67,
+  "no both": 3.83,
+  "K = 2": 4.5,
+  "K = 6": 5.0,
+  "K = 8": 3.83
+ },
+ "limit, times the usual": {
+  "v5": 1.012,
+  "without Granger": 1.197,
+  "without entropy": 1.197,
+  "without delays": 1.012,
+  "without change test": 1.012,
+  "Granger only": 1.012,
+  "plus entropy": 0.857,
+  "past of the price stays": 1.197,
+  "settled stays": 1.012,
+  "level only": 1.197,
+  "no both": 1.197,
+  "K = 2": 1.012,
+  "K = 6": 0.857,
+  "K = 8": 1.197
+ },
+ "table": {
+  "v5": {
+   "all 30": [
+    88.9,
+    2.3
+   ],
+   "known": [
+    92.2,
+    2.9
+   ],
+   "new shapes": [
+    78.6,
+    5.8
+   ],
+   "links of 60%": [
+    74.6,
+    13.6
+   ],
+   "no hint": [
+    95.3,
+    10.2
+   ],
+   "target of without Granger": [
+    91.7,
+    6.7
+   ],
+   "target of without entropy": [
+    85.9,
+    3.1
+   ],
+   "target of without delays": [
+    95.8
+   ],
+   "target of without change test": [
+    91.9,
+    12.5
+   ],
+   "already in the price": [
+    93.1,
+    14.2
+   ],
+   "linked": [
+    91.3,
+    8.1
+   ],
+   "forms": [
+    84.2,
+    4.0
+   ],
+   "both": [
+    90.8,
+    5.2
+   ],
+   "per case": {
+    "none": 95.3,
+    "sentiment 60": 90.0,
+    "sentiment 65": 96.7,
+    "sentiment 70": 97.8,
+    "sentiment 80": 97.8,
+    "volatility 60": 65.0,
+    "volatility 65": 91.4,
+    "volatility 70": 93.9,
+    "volatility 80": 96.9,
+    "both 60": 68.9,
+    "both 65": 95.8,
+    "both 70": 98.6,
+    "both 80": 100.0,
+    "follows the price": 92.8,
+    "size only": 93.9,
+    "sentiment 52": 95.6,
+    "vanished": 91.9,
+    "already in the price": 93.1,
+    "extreme 60": 90.8,
+    "extreme 70": 96.9,
+    "unforeseen 70": 96.9,
+    "unforeseen 80": 97.5,
+    "two islands 60": 88.9,
+    "two islands 70": 96.7,
+    "skewed wave 60": 91.9,
+    "skewed wave 70": 97.8,
+    "local 60": 20.8,
+    "local 70": 71.9,
+    "extreme with volatility 60": 61.9,
+    "extreme with volatility 70": 98.6,
+    "linked 0.5 60": 88.9,
+    "linked 0.5 70": 96.7,
+    "linked 0.8 60": 82.2,
+    "linked 0.8 70": 97.5,
+    "two days back": 95.8,
+    "three days back": 95.8
+   }
+  },
+  "without Granger": {
+   "all 30": [
+    86.8,
+    2.1
+   ],
+   "known": [
+    88.5,
+    2.9
+   ],
+   "new shapes": [
+    80.0,
+    5.7
+   ],
+   "links of 60%": [
+    79.9,
+    14.3
+   ],
+   "no hint": [
+    94.4,
+    11.3
+   ],
+   "target of without Granger": [
+    30.4,
+    8.4
+   ],
+   "target of without entropy": [
+    87.0,
+    3.1
+   ],
+   "target of without delays": [
+    95.2
+   ],
+   "target of without change test": [
+    88.6,
+    12.8
+   ],
+   "already in the price": [
+    0.0,
+    0.0
+   ],
+   "linked": [
+    38.0,
+    10.5
+   ],
+   "forms": [
+    85.1,
+    4.2
+   ],
+   "both": [
+    92.6,
+    5.6
+   ],
+   "per case": {
+    "none": 94.4,
+    "sentiment 60": 89.7,
+    "sentiment 65": 96.1,
+    "sentiment 70": 98.3,
+    "sentiment 80": 96.9,
+    "volatility 60": 77.8,
+    "volatility 65": 95.3,
+    "volatility 70": 96.7,
+    "volatility 80": 98.1,
+    "both 60": 72.2,
+    "both 65": 98.3,
+    "both 70": 100.0,
+    "both 80": 100.0,
+    "follows the price": 93.9,
+    "size only": 91.9,
+    "sentiment 52": 94.4,
+    "vanished": 88.6,
+    "already in the price": 0.0,
+    "extreme 60": 91.7,
+    "extreme 70": 96.1,
+    "unforeseen 70": 96.9,
+    "unforeseen 80": 97.2,
+    "two islands 60": 88.9,
+    "two islands 70": 96.1,
+    "skewed wave 60": 93.9,
+    "skewed wave 70": 98.6,
+    "local 60": 23.3,
+    "local 70": 76.1,
+    "extreme with volatility 60": 63.1,
+    "extreme with volatility 70": 99.7,
+    "linked 0.5 60": 81.1,
+    "linked 0.5 70": 27.5,
+    "linked 0.8 60": 40.6,
+    "linked 0.8 70": 2.8,
+    "two days back": 93.8,
+    "three days back": 96.8
+   }
+  },
+  "without entropy": {
+   "all 30": [
+    48.3,
+    2.1
+   ],
+   "known": [
+    65.9,
+    2.5
+   ],
+   "new shapes": [
+    15.8,
+    5.8
+   ],
+   "links of 60%": [
+    57.4,
+    8.4
+   ],
+   "no hint": [
+    93.9,
+    13.7
+   ],
+   "target of without Granger": [
+    92.4,
+    6.0
+   ],
+   "target of without entropy": [
+    8.8,
+    2.9
+   ],
+   "target of without delays": [
+    96.4
+   ],
+   "target of without change test": [
+    93.9,
+    13.0
+   ],
+   "already in the price": [
+    95.0,
+    10.8
+   ],
+   "linked": [
+    91.8,
+    7.1
+   ],
+   "forms": [
+    11.6,
+    4.0
+   ],
+   "both": [
+    0.6,
+    1.6
+   ],
+   "per case": {
+    "none": 93.9,
+    "sentiment 60": 94.7,
+    "sentiment 65": 96.7,
+    "sentiment 70": 97.5,
+    "sentiment 80": 98.6,
+    "volatility 60": 77.5,
+    "volatility 65": 93.3,
+    "volatility 70": 95.0,
+    "volatility 80": 98.1,
+    "both 60": 0.0,
+    "both 65": 0.3,
+    "both 70": 1.1,
+    "both 80": 0.8,
+    "follows the price": 91.9,
+    "size only": 92.2,
+    "sentiment 52": 88.9,
+    "vanished": 93.9,
+    "already in the price": 95.0,
+    "extreme 60": 4.2,
+    "extreme 70": 4.7,
+    "unforeseen 70": 1.4,
+    "unforeseen 80": 2.5,
+    "two islands 60": 24.2,
+    "two islands 70": 76.7,
+    "skewed wave 60": 6.7,
+    "skewed wave 70": 13.1,
+    "local 60": 2.2,
+    "local 70": 3.3,
+    "extreme with volatility 60": 0.0,
+    "extreme with volatility 70": 0.0,
+    "linked 0.5 60": 93.6,
+    "linked 0.5 70": 97.2,
+    "linked 0.8 60": 81.4,
+    "linked 0.8 70": 95.0,
+    "two days back": 95.8,
+    "three days back": 97.0
+   }
+  },
+  "without delays": {
+   "all 30": [
+    89.3,
+    2.2
+   ],
+   "known": [
+    92.4,
+    2.8
+   ],
+   "new shapes": [
+    79.7,
+    5.7
+   ],
+   "links of 60%": [
+    77.2,
+    13.0
+   ],
+   "no hint": [
+    94.7,
+    11.3
+   ],
+   "target of without Granger": [
+    92.1,
+    6.2
+   ],
+   "target of without entropy": [
+    86.8,
+    3.1
+   ],
+   "target of without delays": [
+    1.5
+   ],
+   "target of without change test": [
+    91.1,
+    12.1
+   ],
+   "already in the price": [
+    93.9,
+    11.9
+   ],
+   "linked": [
+    91.7,
+    7.4
+   ],
+   "forms": [
+    85.0,
+    3.9
+   ],
+   "both": [
+    92.2,
+    5.1
+   ],
+   "per case": {
+    "none": 94.7,
+    "sentiment 60": 91.1,
+    "sentiment 65": 96.7,
+    "sentiment 70": 97.5,
+    "sentiment 80": 97.5,
+    "volatility 60": 66.4,
+    "volatility 65": 90.8,
+    "volatility 70": 94.2,
+    "volatility 80": 96.4,
+    "both 60": 74.2,
+    "both 65": 96.1,
+    "both 70": 98.6,
+    "both 80": 100.0,
+    "follows the price": 94.2,
+    "size only": 92.5,
+    "sentiment 52": 93.9,
+    "vanished": 91.1,
+    "already in the price": 93.9,
+    "extreme 60": 91.7,
+    "extreme 70": 96.1,
+    "unforeseen 70": 96.7,
+    "unforeseen 80": 97.5,
+    "two islands 60": 90.0,
+    "two islands 70": 96.1,
+    "skewed wave 60": 91.4,
+    "skewed wave 70": 97.2,
+    "local 60": 22.8,
+    "local 70": 75.6,
+    "extreme with volatility 60": 66.1,
+    "extreme with volatility 70": 98.6,
+    "linked 0.5 60": 88.9,
+    "linked 0.5 70": 96.7,
+    "linked 0.8 60": 85.0,
+    "linked 0.8 70": 96.1,
+    "two days back": 1.0,
+    "three days back": 2.0
+   }
+  },
+  "without change test": {
+   "all 30": [
+    88.6,
+    2.2
+   ],
+   "known": [
+    91.3,
+    2.7
+   ],
+   "new shapes": [
+    79.9,
+    6.0
+   ],
+   "links of 60%": [
+    78.0,
+    13.0
+   ],
+   "no hint": [
+    95.3,
+    10.2
+   ],
+   "target of without Granger": [
+    92.7,
+    5.7
+   ],
+   "target of without entropy": [
+    87.1,
+    3.0
+   ],
+   "target of without delays": [
+    96.1
+   ],
+   "target of without change test": [
+    55.0,
+    8.8
+   ],
+   "already in the price": [
+    92.8,
+    14.2
+   ],
+   "linked": [
+    92.7,
+    6.8
+   ],
+   "forms": [
+    85.2,
+    3.9
+   ],
+   "both": [
+    92.8,
+    5.2
+   ],
+   "per case": {
+    "none": 95.3,
+    "sentiment 60": 91.9,
+    "sentiment 65": 97.5,
+    "sentiment 70": 98.1,
+    "sentiment 80": 97.8,
+    "volatility 60": 69.2,
+    "volatility 65": 93.3,
+    "volatility 70": 95.6,
+    "volatility 80": 97.2,
+    "both 60": 72.8,
+    "both 65": 98.6,
+    "both 70": 100.0,
+    "both 80": 100.0,
+    "follows the price": 92.2,
+    "size only": 93.6,
+    "sentiment 52": 95.0,
+    "vanished": 55.0,
+    "already in the price": 92.8,
+    "extreme 60": 92.2,
+    "extreme 70": 97.2,
+    "unforeseen 70": 97.2,
+    "unforeseen 80": 97.2,
+    "two islands 60": 90.6,
+    "two islands 70": 96.4,
+    "skewed wave 60": 95.3,
+    "skewed wave 70": 98.1,
+    "local 60": 20.8,
+    "local 70": 73.9,
+    "extreme with volatility 60": 63.9,
+    "extreme with volatility 70": 100.0,
+    "linked 0.5 60": 92.5,
+    "linked 0.5 70": 96.7,
+    "linked 0.8 60": 83.9,
+    "linked 0.8 70": 97.8,
+    "two days back": 96.2,
+    "three days back": 96.0
+   }
+  },
+  "Granger only": {
+   "all 30": [
+    47.9,
+    2.2
+   ],
+   "known": [
+    64.5,
+    2.2
+   ],
+   "new shapes": [
+    18.0,
+    6.0
+   ],
+   "links of 60%": [
+    60.2,
+    7.5
+   ],
+   "no hint": [
+    93.6,
+    11.5
+   ],
+   "target of without Granger": [
+    94.8,
+    5.2
+   ],
+   "target of without entropy": [
+    9.8,
+    3.1
+   ],
+   "target of without delays": [
+    2.1
+   ],
+   "target of without change test": [
+    51.9,
+    6.9
+   ],
+   "already in the price": [
+    95.0,
+    12.0
+   ],
+   "linked": [
+    94.8,
+    6.1
+   ],
+   "forms": [
+    12.7,
+    4.3
+   ],
+   "both": [
+    1.0,
+    2.5
+   ],
+   "per case": {
+    "none": 93.6,
+    "sentiment 60": 96.1,
+    "sentiment 65": 95.8,
+    "sentiment 70": 99.2,
+    "sentiment 80": 98.1,
+    "volatility 60": 84.4,
+    "volatility 65": 96.4,
+    "volatility 70": 96.4,
+    "volatility 80": 99.4,
+    "both 60": 0.0,
+    "both 65": 0.6,
+    "both 70": 1.4,
+    "both 80": 1.9,
+    "follows the price": 91.9,
+    "size only": 93.9,
+    "sentiment 52": 87.5,
+    "vanished": 51.9,
+    "already in the price": 95.0,
+    "extreme 60": 2.5,
+    "extreme 70": 3.9,
+    "unforeseen 70": 0.6,
+    "unforeseen 80": 1.9,
+    "two islands 60": 28.3,
+    "two islands 70": 85.8,
+    "skewed wave 60": 8.1,
+    "skewed wave 70": 15.6,
+    "local 60": 2.8,
+    "local 70": 3.3,
+    "extreme with volatility 60": 0.0,
+    "extreme with volatility 70": 0.0,
+    "linked 0.5 60": 96.9,
+    "linked 0.5 70": 97.2,
+    "linked 0.8 60": 88.3,
+    "linked 0.8 70": 96.7,
+    "two days back": 2.2,
+    "three days back": 2.0
+   }
+  },
+  "plus entropy": {
+   "all 30": [
+    89.1,
+    2.2
+   ],
+   "known": [
+    91.7,
+    2.5
+   ],
+   "new shapes": [
+    80.7,
+    6.0
+   ],
+   "links of 60%": [
+    79.7,
+    13.5
+   ],
+   "no hint": [
+    95.8,
+    9.5
+   ],
+   "target of without Granger": [
+    93.4,
+    5.6
+   ],
+   "target of without entropy": [
+    87.8,
+    3.1
+   ],
+   "target of without delays": [
+    1.4
+   ],
+   "target of without change test": [
+    53.6,
+    9.3
+   ],
+   "already in the price": [
+    93.9,
+    11.5
+   ],
+   "linked": [
+    93.3,
+    6.4
+   ],
+   "forms": [
+    85.9,
+    3.9
+   ],
+   "both": [
+    93.6,
+    5.0
+   ],
+   "per case": {
+    "none": 95.8,
+    "sentiment 60": 93.1,
+    "sentiment 65": 97.8,
+    "sentiment 70": 98.3,
+    "sentiment 80": 97.8,
+    "volatility 60": 70.3,
+    "volatility 65": 93.3,
+    "volatility 70": 96.1,
+    "volatility 80": 97.8,
+    "both 60": 75.8,
+    "both 65": 98.6,
+    "both 70": 100.0,
+    "both 80": 100.0,
+    "follows the price": 93.9,
+    "size only": 92.8,
+    "sentiment 52": 93.9,
+    "vanished": 53.6,
+    "already in the price": 93.9,
+    "extreme 60": 93.1,
+    "extreme 70": 97.2,
+    "unforeseen 70": 97.5,
+    "unforeseen 80": 98.1,
+    "two islands 60": 92.5,
+    "two islands 70": 96.1,
+    "skewed wave 60": 94.2,
+    "skewed wave 70": 97.8,
+    "local 60": 22.2,
+    "local 70": 76.1,
+    "extreme with volatility 60": 66.4,
+    "extreme with volatility 70": 100.0,
+    "linked 0.5 60": 92.8,
+    "linked 0.5 70": 96.9,
+    "linked 0.8 60": 86.1,
+    "linked 0.8 70": 97.5,
+    "two days back": 1.0,
+    "three days back": 1.8
+   }
+  },
+  "past of the price stays": {
+   "all 30": [
+    86.6,
+    2.1
+   ],
+   "known": [
+    88.4,
+    2.7
+   ],
+   "new shapes": [
+    79.7,
+    5.9
+   ],
+   "links of 60%": [
+    79.6,
+    14.6
+   ],
+   "no hint": [
+    94.4,
+    11.3
+   ],
+   "target of without Granger": [
+    74.2,
+    5.6
+   ],
+   "target of without entropy": [
+    86.4,
+    3.0
+   ],
+   "target of without delays": [
+    95.8
+   ],
+   "target of without change test": [
+    93.3,
+    9.8
+   ],
+   "already in the price": [
+    0.0,
+    0.0
+   ],
+   "linked": [
+    92.7,
+    7.1
+   ],
+   "forms": [
+    84.6,
+    3.9
+   ],
+   "both": [
+    91.8,
+    5.4
+   ],
+   "per case": {
+    "none": 94.4,
+    "sentiment 60": 89.2,
+    "sentiment 65": 95.6,
+    "sentiment 70": 97.2,
+    "sentiment 80": 98.1,
+    "volatility 60": 77.8,
+    "volatility 65": 95.0,
+    "volatility 70": 97.2,
+    "volatility 80": 97.2,
+    "both 60": 71.9,
+    "both 65": 96.4,
+    "both 70": 98.9,
+    "both 80": 100.0,
+    "follows the price": 93.9,
+    "size only": 91.9,
+    "sentiment 52": 94.4,
+    "vanished": 93.3,
+    "already in the price": 0.0,
+    "extreme 60": 90.0,
+    "extreme 70": 95.3,
+    "unforeseen 70": 96.4,
+    "unforeseen 80": 96.7,
+    "two islands 60": 88.6,
+    "two islands 70": 96.9,
+    "skewed wave 60": 93.1,
+    "skewed wave 70": 98.1,
+    "local 60": 23.3,
+    "local 70": 76.1,
+    "extreme with volatility 60": 63.1,
+    "extreme with volatility 70": 98.1,
+    "linked 0.5 60": 88.6,
+    "linked 0.5 70": 97.5,
+    "linked 0.8 60": 87.5,
+    "linked 0.8 70": 97.2,
+    "two days back": 95.2,
+    "three days back": 96.2
+   }
+  },
+  "settled stays": {
+   "all 30": [
+    89.0,
+    2.1
+   ],
+   "known": [
+    92.3,
+    2.8
+   ],
+   "new shapes": [
+    78.6,
+    6.0
+   ],
+   "links of 60%": [
+    74.3,
+    13.6
+   ],
+   "no hint": [
+    95.3,
+    10.2
+   ],
+   "target of without Granger": [
+    56.0,
+    7.9
+   ],
+   "target of without entropy": [
+    86.2,
+    3.3
+   ],
+   "target of without delays": [
+    96.4
+   ],
+   "target of without change test": [
+    88.1,
+    13.4
+   ],
+   "already in the price": [
+    93.1,
+    14.2
+   ],
+   "linked": [
+    46.7,
+    10.2
+   ],
+   "forms": [
+    84.3,
+    4.2
+   ],
+   "both": [
+    91.8,
+    5.1
+   ],
+   "per case": {
+    "none": 95.3,
+    "sentiment 60": 89.7,
+    "sentiment 65": 96.9,
+    "sentiment 70": 98.9,
+    "sentiment 80": 98.6,
+    "volatility 60": 63.9,
+    "volatility 65": 91.9,
+    "volatility 70": 95.0,
+    "volatility 80": 97.8,
+    "both 60": 69.2,
+    "both 65": 98.1,
+    "both 70": 100.0,
+    "both 80": 100.0,
+    "follows the price": 92.8,
+    "size only": 93.9,
+    "sentiment 52": 95.6,
+    "vanished": 88.1,
+    "already in the price": 93.1,
+    "extreme 60": 90.6,
+    "extreme 70": 96.7,
+    "unforeseen 70": 97.5,
+    "unforeseen 80": 97.8,
+    "two islands 60": 88.9,
+    "two islands 70": 96.7,
+    "skewed wave 60": 92.2,
+    "skewed wave 70": 98.1,
+    "local 60": 20.8,
+    "local 70": 70.8,
+    "extreme with volatility 60": 61.9,
+    "extreme with volatility 70": 99.7,
+    "linked 0.5 60": 84.2,
+    "linked 0.5 70": 48.1,
+    "linked 0.8 60": 52.8,
+    "linked 0.8 70": 1.9,
+    "two days back": 95.0,
+    "three days back": 97.8
+   }
+  },
+  "level only": {
+   "all 30": [
+    60.1,
+    2.5
+   ],
+   "known": [
+    84.1,
+    2.6
+   ],
+   "new shapes": [
+    15.0,
+    6.2
+   ],
+   "links of 60%": [
+    83.7,
+    10.9
+   ],
+   "no hint": [
+    93.6,
+    13.8
+   ],
+   "target of without Granger": [
+    82.7,
+    7.2
+   ],
+   "target of without entropy": [
+    31.4,
+    3.5
+   ],
+   "target of without delays": [
+    95.9
+   ],
+   "target of without change test": [
+    94.2,
+    13.0
+   ],
+   "already in the price": [
+    94.4,
+    10.9
+   ],
+   "linked": [
+    79.7,
+    8.0
+   ],
+   "forms": [
+    10.8,
+    4.2
+   ],
+   "both": [
+    93.3,
+    5.0
+   ],
+   "per case": {
+    "none": 93.6,
+    "sentiment 60": 94.7,
+    "sentiment 65": 96.9,
+    "sentiment 70": 96.9,
+    "sentiment 80": 98.6,
+    "volatility 60": 75.6,
+    "volatility 65": 91.9,
+    "volatility 70": 94.4,
+    "volatility 80": 96.7,
+    "both 60": 80.8,
+    "both 65": 95.6,
+    "both 70": 96.9,
+    "both 80": 100.0,
+    "follows the price": 91.1,
+    "size only": 94.2,
+    "sentiment 52": 87.2,
+    "vanished": 94.2,
+    "already in the price": 94.4,
+    "extreme 60": 3.1,
+    "extreme 70": 4.2,
+    "unforeseen 70": 0.8,
+    "unforeseen 80": 1.4,
+    "two islands 60": 20.6,
+    "two islands 70": 75.3,
+    "skewed wave 60": 5.6,
+    "skewed wave 70": 11.4,
+    "local 60": 1.9,
+    "local 70": 2.2,
+    "extreme with volatility 60": 0.8,
+    "extreme with volatility 70": 1.9,
+    "linked 0.5 60": 92.8,
+    "linked 0.5 70": 91.4,
+    "linked 0.8 60": 75.8,
+    "linked 0.8 70": 58.9,
+    "two days back": 95.0,
+    "three days back": 96.8
+   }
+  },
+  "no both": {
+   "all 30": [
+    71.8,
+    2.2
+   ],
+   "known": [
+    74.2,
+    2.4
+   ],
+   "new shapes": [
+    59.4,
+    5.4
+   ],
+   "links of 60%": [
+    52.6,
+    10.8
+   ],
+   "no hint": [
+    94.7,
+    11.3
+   ],
+   "target of without Granger": [
+    92.2,
+    7.0
+   ],
+   "target of without entropy": [
+    53.9,
+    2.9
+   ],
+   "target of without delays": [
+    96.2
+   ],
+   "target of without change test": [
+    92.5,
+    12.1
+   ],
+   "already in the price": [
+    93.9,
+    11.9
+   ],
+   "linked": [
+    91.8,
+    8.4
+   ],
+   "forms": [
+    71.7,
+    3.8
+   ],
+   "both": [
+    0.4,
+    1.5
+   ],
+   "per case": {
+    "none": 94.7,
+    "sentiment 60": 90.3,
+    "sentiment 65": 95.6,
+    "sentiment 70": 97.8,
+    "sentiment 80": 96.9,
+    "volatility 60": 66.9,
+    "volatility 65": 91.7,
+    "volatility 70": 94.2,
+    "volatility 80": 98.6,
+    "both 60": 0.6,
+    "both 65": 0.0,
+    "both 70": 1.1,
+    "both 80": 0.0,
+    "follows the price": 91.4,
+    "size only": 93.3,
+    "sentiment 52": 95.3,
+    "vanished": 92.5,
+    "already in the price": 93.9,
+    "extreme 60": 92.5,
+    "extreme 70": 96.7,
+    "unforeseen 70": 97.5,
+    "unforeseen 80": 97.8,
+    "two islands 60": 91.1,
+    "two islands 70": 96.4,
+    "skewed wave 60": 92.5,
+    "skewed wave 70": 98.1,
+    "local 60": 23.3,
+    "local 70": 73.6,
+    "extreme with volatility 60": 0.3,
+    "extreme with volatility 70": 0.3,
+    "linked 0.5 60": 88.9,
+    "linked 0.5 70": 98.3,
+    "linked 0.8 60": 83.1,
+    "linked 0.8 70": 96.9,
+    "two days back": 96.0,
+    "three days back": 96.5
+   }
+  },
+  "K = 2": {
+   "all 30": [
+    71.7,
+    2.3
+   ],
+   "known": [
+    92.9,
+    2.5
+   ],
+   "new shapes": [
+    36.4,
+    6.2
+   ],
+   "links of 60%": [
+    78.8,
+    10.9
+   ],
+   "no hint": [
+    95.6,
+    10.6
+   ],
+   "target of without Granger": [
+    92.3,
+    6.5
+   ],
+   "target of without entropy": [
+    53.1,
+    3.7
+   ],
+   "target of without delays": [
+    96.8
+   ],
+   "target of without change test": [
+    93.6,
+    11.9
+   ],
+   "already in the price": [
+    93.6,
+    13.1
+   ],
+   "linked": [
+    91.9,
+    7.6
+   ],
+   "forms": [
+    40.3,
+    4.4
+   ],
+   "both": [
+    91.6,
+    5.1
+   ],
+   "per case": {
+    "none": 95.6,
+    "sentiment 60": 91.4,
+    "sentiment 65": 96.7,
+    "sentiment 70": 95.8,
+    "sentiment 80": 98.1,
+    "volatility 60": 70.6,
+    "volatility 65": 93.1,
+    "volatility 70": 94.4,
+    "volatility 80": 96.9,
+    "both 60": 74.4,
+    "both 65": 95.0,
+    "both 70": 97.2,
+    "both 80": 99.7,
+    "follows the price": 93.9,
+    "size only": 94.2,
+    "sentiment 52": 94.2,
+    "vanished": 93.6,
+    "already in the price": 93.6,
+    "extreme 60": 92.8,
+    "extreme 70": 96.7,
+    "unforeseen 70": 1.7,
+    "unforeseen 80": 1.4,
+    "two islands 60": 18.9,
+    "two islands 70": 78.1,
+    "skewed wave 60": 3.3,
+    "skewed wave 70": 7.2,
+    "local 60": 3.9,
+    "local 70": 13.6,
+    "extreme with volatility 60": 68.1,
+    "extreme with volatility 70": 98.1,
+    "linked 0.5 60": 91.1,
+    "linked 0.5 70": 95.3,
+    "linked 0.8 60": 87.2,
+    "linked 0.8 70": 94.2,
+    "two days back": 96.0,
+    "three days back": 97.5
+   }
+  },
+  "K = 6": {
+   "all 30": [
+    88.7,
+    2.3
+   ],
+   "known": [
+    91.9,
+    2.9
+   ],
+   "new shapes": [
+    78.5,
+    5.5
+   ],
+   "links of 60%": [
+    71.0,
+    14.0
+   ],
+   "no hint": [
+    95.0,
+    10.3
+   ],
+   "target of without Granger": [
+    90.9,
+    6.6
+   ],
+   "target of without entropy": [
+    85.2,
+    3.5
+   ],
+   "target of without delays": [
+    96.0
+   ],
+   "target of without change test": [
+    90.8,
+    12.1
+   ],
+   "already in the price": [
+    93.9,
+    14.4
+   ],
+   "linked": [
+    90.2,
+    8.8
+   ],
+   "forms": [
+    83.9,
+    4.0
+   ],
+   "both": [
+    89.4,
+    6.8
+   ],
+   "per case": {
+    "none": 95.0,
+    "sentiment 60": 89.4,
+    "sentiment 65": 98.6,
+    "sentiment 70": 97.8,
+    "sentiment 80": 98.3,
+    "volatility 60": 60.0,
+    "volatility 65": 91.4,
+    "volatility 70": 95.8,
+    "volatility 80": 96.7,
+    "both 60": 63.6,
+    "both 65": 94.4,
+    "both 70": 99.4,
+    "both 80": 100.0,
+    "follows the price": 96.9,
+    "size only": 95.0,
+    "sentiment 52": 96.9,
+    "vanished": 90.8,
+    "already in the price": 93.9,
+    "extreme 60": 87.8,
+    "extreme 70": 96.9,
+    "unforeseen 70": 97.2,
+    "unforeseen 80": 96.4,
+    "two islands 60": 88.1,
+    "two islands 70": 97.8,
+    "skewed wave 60": 87.5,
+    "skewed wave 70": 97.8,
+    "local 60": 18.6,
+    "local 70": 83.6,
+    "extreme with volatility 60": 55.6,
+    "extreme with volatility 70": 99.2,
+    "linked 0.5 60": 87.2,
+    "linked 0.5 70": 98.3,
+    "linked 0.8 60": 76.4,
+    "linked 0.8 70": 98.9,
+    "two days back": 95.8,
+    "three days back": 96.2
+   }
+  },
+  "K = 8": {
+   "all 30": [
+    87.9,
+    2.8
+   ],
+   "known": [
+    91.0,
+    3.4
+   ],
+   "new shapes": [
+    78.0,
+    6.6
+   ],
+   "links of 60%": [
+    69.4,
+    12.6
+   ],
+   "no hint": [
+    93.9,
+    12.3
+   ],
+   "target of without Granger": [
+    90.3,
+    7.1
+   ],
+   "target of without entropy": [
+    84.7,
+    3.9
+   ],
+   "target of without delays": [
+    95.2
+   ],
+   "target of without change test": [
+    84.2,
+    16.1
+   ],
+   "already in the price": [
+    95.0,
+    13.5
+   ],
+   "linked": [
+    89.1,
+    9.2
+   ],
+   "forms": [
+    83.4,
+    4.7
+   ],
+   "both": [
+    88.5,
+    6.9
+   ],
+   "per case": {
+    "none": 93.9,
+    "sentiment 60": 86.7,
+    "sentiment 65": 96.1,
+    "sentiment 70": 97.2,
+    "sentiment 80": 98.1,
+    "volatility 60": 61.4,
+    "volatility 65": 90.3,
+    "volatility 70": 96.9,
+    "volatility 80": 96.9,
+    "both 60": 60.3,
+    "both 65": 94.7,
+    "both 70": 99.2,
+    "both 80": 100.0,
+    "follows the price": 94.4,
+    "size only": 94.4,
+    "sentiment 52": 94.7,
+    "vanished": 84.2,
+    "already in the price": 95.0,
+    "extreme 60": 87.8,
+    "extreme 70": 96.9,
+    "unforeseen 70": 97.5,
+    "unforeseen 80": 94.7,
+    "two islands 60": 86.7,
+    "two islands 70": 96.7,
+    "skewed wave 60": 86.9,
+    "skewed wave 70": 96.7,
+    "local 60": 19.2,
+    "local 70": 84.7,
+    "extreme with volatility 60": 54.2,
+    "extreme with volatility 70": 99.2,
+    "linked 0.5 60": 87.5,
+    "linked 0.5 70": 95.6,
+    "linked 0.8 60": 75.8,
+    "linked 0.8 70": 97.5,
+    "two days back": 96.0,
+    "three days back": 94.5
+   }
+  }
+ },
+ "v5 minus": {
+  "without Granger": {
+   "all 30": [
+    2.06,
+    1.58,
+    2.52
+   ],
+   "known": [
+    3.62,
+    3.01,
+    4.24
+   ],
+   "new shapes": [
+    -1.39,
+    -2.15,
+    -0.59
+   ],
+   "links of 60%": [
+    -5.28,
+    -7.5,
+    -3.15
+   ],
+   "no hint": [
+    0.83,
+    -1.11,
+    3.06
+   ],
+   "target of without Granger": [
+    61.28,
+    58.78,
+    63.89
+   ],
+   "target of without entropy": [
+    -1.13,
+    -1.58,
+    -0.66
+   ],
+   "target of without delays": [
+    0.5,
+    -1.0,
+    2.0
+   ],
+   "target of without change test": [
+    3.33,
+    0.56,
+    6.39
+   ],
+   "already in the price": [
+    93.06,
+    89.17,
+    96.39
+   ],
+   "linked": [
+    53.33,
+    50.28,
+    56.39
+   ],
+   "forms": [
+    -0.9,
+    -1.46,
+    -0.32
+   ],
+   "both": [
+    -1.81,
+    -2.64,
+    -0.97
+   ]
+  },
+  "without entropy": {
+   "all 30": [
+    40.59,
+    39.94,
+    41.25
+   ],
+   "known": [
+    26.24,
+    25.47,
+    26.99
+   ],
+   "new shapes": [
+    62.81,
+    60.66,
+    64.97
+   ],
+   "links of 60%": [
+    17.22,
+    13.98,
+    20.37
+   ],
+   "no hint": [
+    1.39,
+    -1.94,
+    5.28
+   ],
+   "target of without Granger": [
+    -0.78,
+    -2.39,
+    0.78
+   ],
+   "target of without entropy": [
+    77.07,
+    75.99,
+    78.19
+   ],
+   "target of without delays": [
+    -0.62,
+    -2.5,
+    1.12
+   ],
+   "target of without change test": [
+    -1.94,
+    -5.0,
+    1.11
+   ],
+   "already in the price": [
+    -1.94,
+    -5.83,
+    1.67
+   ],
+   "linked": [
+    -0.49,
+    -2.36,
+    1.39
+   ],
+   "forms": [
+    72.66,
+    71.16,
+    74.17
+   ],
+   "both": [
+    90.28,
+    88.89,
+    91.67
+   ]
+  },
+  "without delays": {
+   "all 30": [
+    -0.44,
+    -0.85,
+    -0.06
+   ],
+   "known": [
+    -0.22,
+    -0.74,
+    0.26
+   ],
+   "new shapes": [
+    -1.15,
+    -1.84,
+    -0.45
+   ],
+   "links of 60%": [
+    -2.59,
+    -4.07,
+    -1.2
+   ],
+   "no hint": [
+    0.56,
+    -1.67,
+    2.5
+   ],
+   "target of without Granger": [
+    -0.44,
+    -1.28,
+    0.39
+   ],
+   "target of without entropy": [
+    -0.9,
+    -1.32,
+    -0.49
+   ],
+   "target of without delays": [
+    94.25,
+    92.5,
+    95.88
+   ],
+   "target of without change test": [
+    0.83,
+    -0.83,
+    2.5
+   ],
+   "already in the price": [
+    -0.83,
+    -3.89,
+    1.94
+   ],
+   "linked": [
+    -0.35,
+    -1.39,
+    0.76
+   ],
+   "forms": [
+    -0.74,
+    -1.27,
+    -0.23
+   ],
+   "both": [
+    -1.39,
+    -1.94,
+    -0.83
+   ]
+  },
+  "without change test": {
+   "all 30": [
+    0.25,
+    0.03,
+    0.47
+   ],
+   "known": [
+    0.89,
+    0.61,
+    1.17
+   ],
+   "new shapes": [
+    -1.28,
+    -1.74,
+    -0.87
+   ],
+   "links of 60%": [
+    -3.33,
+    -4.44,
+    -2.31
+   ],
+   "no hint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "target of without Granger": [
+    -1.06,
+    -1.61,
+    -0.56
+   ],
+   "target of without entropy": [
+    -1.25,
+    -1.56,
+    -0.95
+   ],
+   "target of without delays": [
+    -0.38,
+    -1.0,
+    0.0
+   ],
+   "target of without change test": [
+    36.94,
+    33.89,
+    40.0
+   ],
+   "already in the price": [
+    0.28,
+    0.0,
+    0.83
+   ],
+   "linked": [
+    -1.39,
+    -2.08,
+    -0.76
+   ],
+   "forms": [
+    -1.0,
+    -1.3,
+    -0.69
+   ],
+   "both": [
+    -2.01,
+    -2.71,
+    -1.39
+   ]
+  },
+  "Granger only": {
+   "all 30": [
+    40.99,
+    40.31,
+    41.7
+   ],
+   "known": [
+    27.65,
+    26.9,
+    28.39
+   ],
+   "new shapes": [
+    60.59,
+    58.33,
+    62.85
+   ],
+   "links of 60%": [
+    14.44,
+    11.2,
+    17.59
+   ],
+   "no hint": [
+    1.67,
+    -1.39,
+    4.72
+   ],
+   "target of without Granger": [
+    -3.17,
+    -5.0,
+    -1.39
+   ],
+   "target of without entropy": [
+    76.09,
+    74.97,
+    77.24
+   ],
+   "target of without delays": [
+    93.62,
+    91.75,
+    95.25
+   ],
+   "target of without change test": [
+    40.0,
+    36.67,
+    43.33
+   ],
+   "already in the price": [
+    -1.94,
+    -6.11,
+    2.22
+   ],
+   "linked": [
+    -3.47,
+    -5.56,
+    -1.53
+   ],
+   "forms": [
+    71.5,
+    69.91,
+    73.12
+   ],
+   "both": [
+    89.86,
+    88.33,
+    91.39
+   ]
+  },
+  "plus entropy": {
+   "all 30": [
+    -0.26,
+    -0.69,
+    0.15
+   ],
+   "known": [
+    0.5,
+    -0.01,
+    1.0
+   ],
+   "new shapes": [
+    -2.08,
+    -2.85,
+    -1.35
+   ],
+   "links of 60%": [
+    -5.09,
+    -6.85,
+    -3.43
+   ],
+   "no hint": [
+    -0.56,
+    -2.5,
+    1.39
+   ],
+   "target of without Granger": [
+    -1.78,
+    -2.67,
+    -0.94
+   ],
+   "target of without entropy": [
+    -1.96,
+    -2.45,
+    -1.49
+   ],
+   "target of without delays": [
+    94.38,
+    92.62,
+    96.0
+   ],
+   "target of without change test": [
+    38.33,
+    35.0,
+    41.67
+   ],
+   "already in the price": [
+    -0.83,
+    -3.61,
+    1.67
+   ],
+   "linked": [
+    -2.01,
+    -3.06,
+    -1.04
+   ],
+   "forms": [
+    -1.69,
+    -2.27,
+    -1.16
+   ],
+   "both": [
+    -2.78,
+    -3.47,
+    -2.08
+   ]
+  },
+  "past of the price stays": {
+   "all 30": [
+    2.27,
+    1.84,
+    2.69
+   ],
+   "known": [
+    3.76,
+    3.18,
+    4.35
+   ],
+   "new shapes": [
+    -1.08,
+    -1.84,
+    -0.31
+   ],
+   "links of 60%": [
+    -5.0,
+    -7.22,
+    -2.87
+   ],
+   "no hint": [
+    0.83,
+    -1.11,
+    3.06
+   ],
+   "target of without Granger": [
+    17.5,
+    16.17,
+    18.72
+   ],
+   "target of without entropy": [
+    -0.54,
+    -0.95,
+    -0.12
+   ],
+   "target of without delays": [
+    0.0,
+    -1.0,
+    1.0
+   ],
+   "target of without change test": [
+    -1.39,
+    -3.89,
+    0.83
+   ],
+   "already in the price": [
+    93.06,
+    89.17,
+    96.39
+   ],
+   "linked": [
+    -1.39,
+    -2.92,
+    0.07
+   ],
+   "forms": [
+    -0.39,
+    -0.9,
+    0.12
+   ],
+   "both": [
+    -0.97,
+    -1.67,
+    -0.35
+   ]
+  },
+  "settled stays": {
+   "all 30": [
+    -0.14,
+    -0.37,
+    0.09
+   ],
+   "known": [
+    -0.14,
+    -0.43,
+    0.14
+   ],
+   "new shapes": [
+    -0.07,
+    -0.52,
+    0.38
+   ],
+   "links of 60%": [
+    0.37,
+    -0.19,
+    0.93
+   ],
+   "no hint": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "target of without Granger": [
+    35.67,
+    33.67,
+    37.78
+   ],
+   "target of without entropy": [
+    -0.3,
+    -0.59,
+    0.0
+   ],
+   "target of without delays": [
+    -0.62,
+    -1.88,
+    0.62
+   ],
+   "target of without change test": [
+    3.89,
+    1.67,
+    6.11
+   ],
+   "already in the price": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "linked": [
+    44.58,
+    42.08,
+    47.22
+   ],
+   "forms": [
+    -0.07,
+    -0.49,
+    0.35
+   ],
+   "both": [
+    -0.97,
+    -1.46,
+    -0.56
+   ]
+  },
+  "level only": {
+   "all 30": [
+    28.77,
+    28.06,
+    29.49
+   ],
+   "known": [
+    8.1,
+    7.33,
+    8.85
+   ],
+   "new shapes": [
+    63.61,
+    61.39,
+    65.83
+   ],
+   "links of 60%": [
+    -9.07,
+    -12.13,
+    -6.11
+   ],
+   "no hint": [
+    1.67,
+    -1.94,
+    5.56
+   ],
+   "target of without Granger": [
+    9.0,
+    7.11,
+    10.89
+   ],
+   "target of without entropy": [
+    54.48,
+    53.32,
+    55.64
+   ],
+   "target of without delays": [
+    -0.12,
+    -1.88,
+    1.75
+   ],
+   "target of without change test": [
+    -2.22,
+    -5.28,
+    0.56
+   ],
+   "already in the price": [
+    -1.39,
+    -5.56,
+    2.22
+   ],
+   "linked": [
+    11.6,
+    9.44,
+    13.75
+   ],
+   "forms": [
+    73.47,
+    71.92,
+    75.0
+   ],
+   "both": [
+    -2.5,
+    -3.89,
+    -1.04
+   ]
+  },
+  "no both": {
+   "all 30": [
+    17.05,
+    16.59,
+    17.49
+   ],
+   "known": [
+    17.96,
+    17.47,
+    18.44
+   ],
+   "new shapes": [
+    19.13,
+    18.09,
+    20.17
+   ],
+   "links of 60%": [
+    22.04,
+    19.81,
+    24.17
+   ],
+   "no hint": [
+    0.56,
+    -0.83,
+    2.22
+   ],
+   "target of without Granger": [
+    -0.56,
+    -1.17,
+    0.06
+   ],
+   "target of without entropy": [
+    32.03,
+    31.34,
+    32.71
+   ],
+   "target of without delays": [
+    -0.5,
+    -1.5,
+    0.5
+   ],
+   "target of without change test": [
+    -0.56,
+    -2.5,
+    1.39
+   ],
+   "already in the price": [
+    -0.83,
+    -2.78,
+    0.83
+   ],
+   "linked": [
+    -0.49,
+    -1.18,
+    0.21
+   ],
+   "forms": [
+    12.57,
+    11.81,
+    13.33
+   ],
+   "both": [
+    90.42,
+    89.1,
+    91.81
+   ]
+  },
+  "K = 2": {
+   "all 30": [
+    17.14,
+    16.58,
+    17.69
+   ],
+   "known": [
+    -0.74,
+    -1.35,
+    -0.14
+   ],
+   "new shapes": [
+    42.19,
+    40.21,
+    44.13
+   ],
+   "links of 60%": [
+    -4.17,
+    -6.39,
+    -1.94
+   ],
+   "no hint": [
+    -0.28,
+    -3.06,
+    2.5
+   ],
+   "target of without Granger": [
+    -0.61,
+    -2.17,
+    0.89
+   ],
+   "target of without entropy": [
+    32.76,
+    31.81,
+    33.72
+   ],
+   "target of without delays": [
+    -1.0,
+    -2.62,
+    0.62
+   ],
+   "target of without change test": [
+    -1.67,
+    -4.72,
+    1.39
+   ],
+   "already in the price": [
+    -0.56,
+    -3.89,
+    2.78
+   ],
+   "linked": [
+    -0.63,
+    -2.43,
+    1.11
+   ],
+   "forms": [
+    43.94,
+    42.66,
+    45.21
+   ],
+   "both": [
+    -0.76,
+    -2.08,
+    0.62
+   ]
+  },
+  "K = 6": {
+   "all 30": [
+    0.19,
+    -0.33,
+    0.69
+   ],
+   "known": [
+    0.21,
+    -0.42,
+    0.81
+   ],
+   "new shapes": [
+    0.07,
+    -0.97,
+    1.11
+   ],
+   "links of 60%": [
+    3.61,
+    1.2,
+    6.02
+   ],
+   "no hint": [
+    0.28,
+    -2.5,
+    3.06
+   ],
+   "target of without Granger": [
+    0.72,
+    -0.28,
+    1.67
+   ],
+   "target of without entropy": [
+    0.64,
+    -0.02,
+    1.3
+   ],
+   "target of without delays": [
+    -0.25,
+    -1.5,
+    1.0
+   ],
+   "target of without change test": [
+    1.11,
+    -1.39,
+    3.61
+   ],
+   "already in the price": [
+    -0.83,
+    -3.61,
+    1.94
+   ],
+   "linked": [
+    1.11,
+    -0.07,
+    2.22
+   ],
+   "forms": [
+    0.37,
+    -0.44,
+    1.16
+   ],
+   "both": [
+    1.46,
+    0.21,
+    2.78
+   ]
+  },
+  "K = 8": {
+   "all 30": [
+    1.02,
+    0.35,
+    1.66
+   ],
+   "known": [
+    1.19,
+    0.49,
+    1.89
+   ],
+   "new shapes": [
+    0.56,
+    -0.9,
+    1.98
+   ],
+   "links of 60%": [
+    5.19,
+    2.78,
+    7.59
+   ],
+   "no hint": [
+    1.39,
+    -1.67,
+    4.44
+   ],
+   "target of without Granger": [
+    1.39,
+    -0.11,
+    2.89
+   ],
+   "target of without entropy": [
+    1.18,
+    0.31,
+    2.07
+   ],
+   "target of without delays": [
+    0.5,
+    -1.0,
+    2.12
+   ],
+   "target of without change test": [
+    7.78,
+    4.44,
+    11.39
+   ],
+   "already in the price": [
+    -1.94,
+    -5.83,
+    2.23
+   ],
+   "linked": [
+    2.22,
+    0.69,
+    3.75
+   ],
+   "forms": [
+    0.81,
+    -0.28,
+    1.87
+   ],
+   "both": [
+    2.29,
+    0.9,
+    3.75
+   ]
+  }
+ },
+ "strength": {
+  "I3b": [
+   0.437,
+   0.344,
+   0.529
+  ],
+  "groups, with minus without": {
+   "linear": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "trees": [
+    0.008,
+    -0.009,
+    0.025
+   ],
+   "recurrent and attention": [
+    -0.051,
+    -0.085,
+    -0.017
+   ],
+   "dense": [
+    1.572,
+    1.319,
+    1.825
+   ]
+  },
+  "groups, with": {
+   "linear": [
+    1.605,
+    1.538,
+    1.672
+   ],
+   "trees": [
+    2.031,
+    1.949,
+    2.113
+   ],
+   "recurrent and attention": [
+    1.099,
+    0.966,
+    1.232
+   ],
+   "dense": [
+    0.066,
+    -0.029,
+    0.16
+   ]
+  },
+  "groups, without": {
+   "linear": [
+    1.605,
+    1.538,
+    1.672
+   ],
+   "trees": [
+    2.023,
+    1.953,
+    2.093
+   ],
+   "recurrent and attention": [
+    1.15,
+    1.034,
+    1.267
+   ],
+   "dense": [
+    -1.507,
+    -1.768,
+    -1.245
+   ]
+  },
+  "ways to act": {
+   "always random forest": [
+    1.812,
+    1.732,
+    1.892
+   ],
+   "random forest when advised": [
+    2.014,
+    1.924,
+    2.103
+   ],
+   "chosen by strength": [
+    2.035,
+    1.939,
+    2.132
+   ],
+   "chosen minus random forest when advised": [
+    0.022,
+    0.007,
+    0.036
+   ],
+   "always the random walk": 0
+  },
+  "half-years": 1200,
+  "advised": 761
+ },
+ "rules": {
+  "I1": {
+   "v5 minus": [
+    61.28,
+    58.0,
+    64.67
+   ],
+   "holds": true
+  },
+  "I2": {
+   "v5 minus": [
+    77.07,
+    75.64,
+    78.52
+   ],
+   "holds": true
+  },
+  "I3a": {
+   "v5 minus": [
+    94.25,
+    92.0,
+    96.38
+   ],
+   "holds": true
+  },
+  "I3b": {
+   "v5 minus": [
+    0.437,
+    0.344,
+    0.529
+   ],
+   "holds": true
+  },
+  "I4": {
+   "v5 minus": [
+    36.94,
+    32.78,
+    40.83
+   ],
+   "holds": true
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "experiment_id": "EXP-043",
+ "run_id": "EXP-043-R001",
+ "kind": "exploratory",
+ "synthetic": true,
+ "model": "FEDE with LightGBM (Zenodo 23330544)",
+ "seed": 20261010,
+ "status": "COMPLETED",
+ "started_at": "2026-12-31T22:36:21+07:00",
+ "completed_at": "2026-12-31T22:37:43+07:00",
+ "duration_seconds": 82,
+ "config_sha256": "d6fa65ed53d17f1c2049ed96cfbc9f1a907ebee35292df645816aa1f7b5d44eb",
+ "metrics_sha256": "909364561cffa19875c2a8db8ace3b1429c0abc64b9255818816ea3a435ce467",
+ "interpretation": "SYNTHETIC, run in Colab before registration. B6 holds: v2 84.1 against F1 40.0, F2 37.9, F3 25.1; FEDE better on the unforeseen shape. Plan section 27b.",
+ "config": "configs/fede_colab_SYNTHETIC.json",
+ "script": "experiments/colab_fede.ipynb (run in Google Colab)",
+ "python": "3.12.10",
+ "used_for": "comparison with known methods"
+}
