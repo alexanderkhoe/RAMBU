@@ -79,22 +79,26 @@ def cases():
 
 
 def pay():
+    """Left: how often the hint is found. Right: what each way of working gains or loses, named at the end of its line."""
     p = F.load("advice_forecast.json")["planted"]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(6.9, 2.45), gridspec_kw={"width_ratios": [1, 1.25]})
-    H = (53, 55, 57, 60, 65)
-    for k, (first, lab, ls, mk) in enumerate(((2, "Sentiment", "-", "o"), (7, "Volatility", "--", "s"), (12, "Only together", ":", "^"))):
-        a.plot(H, [p["exactly right, %"]["RAMBU"][f"BP{first + j:02d}"] for j in range(5)], color="k", ls=ls, marker=mk, ms=4, lw=1, mfc=("k", "white", ".6")[k], label=lab)
-    a.set_xticks(H), a.set_ylim(0, 103)
-    a.set_xlabel("Days on which the hint is right (%)"), a.set_ylabel("Right advice of RAMBU (%)")
-    a.legend(frameon=False, fontsize=9, loc="lower right", borderaxespad=.2)
+    fig, (a, b) = plt.subplots(1, 2, figsize=(6.9, 2.55), gridspec_kw={"width_ratios": [1, 1.6]})
+    H, pos = (53, 55, 57, 60, 65), np.arange(5)
+    for k, (first, lab, ls, mk) in enumerate(((2, "hint in sentiment", "-", "o"), (7, "hint in volatility", "--", "s"), (12, "only in both together", ":", "^"))):
+        a.plot(pos, [p["exactly right, %"]["RAMBU"][f"BP{first + j:02d}"] for j in range(5)], color="k", ls=ls, marker=mk, ms=4, lw=1, mfc=("k", "white", ".6")[k], label=lab)
+    a.set_xticks(pos, H), a.set_ylim(0, 128), a.set_yticks(range(0, 101, 20))
+    a.set_title("Does RAMBU find the hint?", fontsize=10)
+    a.set_xlabel("Hint right on (% of days)"), a.set_ylabel("Hint found (%)")
+    a.legend(frameon=False, fontsize=8, loc="upper left", borderaxespad=.1, handlelength=1.6)
     H, pos = (50, *H), np.arange(6)
-    b.axhline(0, color=".5", lw=.8, ls="--")
-    for k, (w, lab, ls, mk, c, fc) in enumerate((("always", "Always random forest", "--", "s", ".45", "white"), ("usual trial", "Usual trial", ":", "^", ".45", ".6"), ("strict trial", "Strict trial", "-.", "D", "k", "white"), ("RAMBU", "RAMBU", "-", "o", "k", "k"))):
+    b.axhspan(-1.1, 0, color=".93", lw=0), b.axhline(0, color=".4", lw=.8)
+    for w, lab, ls, mk, c, fc, lw, y in (("always", "Always random forest", "--", "s", ".45", "white", 1, 1.93), ("usual trial", "Usual trial", ":", "^", ".45", ".6", 1, 1.33), ("strict trial", "Strict trial", "-.", "D", "k", "white", 1, .51), ("RAMBU", "RAMBU", "-", "o", "k", "k", 1.8, 1.64)):
         v = np.array([p["by strength"][w][str(h)] for h in H])
-        b.errorbar(pos + .05 * (k - 1.5), v[:, 0], yerr=[v[:, 0] - v[:, 1], v[:, 2] - v[:, 0]], color=c, ls=ls, marker=mk, ms=4, lw=1, mfc=fc, capsize=1.5, label=lab)
-    b.set_xticks(pos, ["none", *map(str, H[1:])])
-    b.set_xlabel("Days on which the hint is right (%)"), b.set_ylabel("Gain over the random walk (%)")
-    b.legend(frameon=False, fontsize=9, loc="upper left", borderaxespad=.2)
+        b.errorbar(pos, v[:, 0], yerr=[v[:, 0] - v[:, 1], v[:, 2] - v[:, 0]], color=c, ls=ls, marker=mk, ms=4, lw=lw, mfc=fc, capsize=1.5, elinewidth=.8)
+        b.text(5.17, y, lab, va="center", fontsize=9, fontweight="bold" if w == "RAMBU" else "normal")
+    b.text(-.2, .17, "better than the random walk", fontsize=8, style="italic"), b.text(5.1, -.95, "worse than the random walk", fontsize=8, style="italic", ha="right")
+    b.set_xticks(pos, ["no hint", *map(str, H[1:])]), b.set_xlim(-.3, 7.3), b.set_ylim(-1.1, 2.1)
+    b.set_title("Does following the advice pay?", fontsize=10)
+    b.set_xlabel("Hint right on (% of days)", x=.37), b.set_ylabel("Gain (%)")
     fig.tight_layout(w_pad=1.2)
     fig.savefig(F.OUT / "v09_forecast_SYNTHETIC.png")
 

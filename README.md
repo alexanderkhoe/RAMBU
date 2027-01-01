@@ -60,6 +60,7 @@ python experiments/sota_table.py                  # results/sota_two_versions.*
 python experiments/advice_forecast.py rules       # results/advice_forecast.json
 python experiments/rivals_new.py rules            # results/rivals_new.json
 python experiments/fede_new.py rules              # results/fede_new.json
+python experiments/figure_advice_example.py       # Figure 5, results/figures/v10_advice_SYNTHETIC.png
 python experiments/rerun.py EXP-048-R001          # runs an experiment again, in my_runs/
 ```
 
